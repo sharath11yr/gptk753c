@@ -676,5 +676,11 @@
     "topic": "Data Structures & Algorithms: Tries - Applications: Auto-complete and Spell Checker",
     "title": "How Auto-Complete & Spell Checkers Actually Work (The Trie Secret)",
     "youtube_id": "5AKnf8NpwLY"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Data Structures & Algorithms: Segment Tree - Introduction and Range Query Problem",
+    "title": "Why Binary Search is Faster Than Linear Search",
+    "youtube_id": "vaiP5U-U9zA"
   }
 ]
