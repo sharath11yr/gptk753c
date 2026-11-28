@@ -670,5 +670,11 @@
     "topic": "Data Structures & Algorithms: Tries - Search and Delete Operation",
     "title": "Search and Delete in a Trie: The Hidden Logic Behind Predictive Text",
     "youtube_id": "6rJGl65EJdg"
+  },
+  {
+    "date": "2026-11-28",
+    "topic": "Data Structures & Algorithms: Tries - Applications: Auto-complete and Spell Checker",
+    "title": "How Auto-Complete & Spell Checkers Actually Work (The Trie Secret)",
+    "youtube_id": "5AKnf8NpwLY"
   }
 ]
