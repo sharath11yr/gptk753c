@@ -688,5 +688,11 @@
     "topic": "Data Structures & Algorithms: Segment Tree - Point Update and Building the Tree",
     "title": "Point Update and Building the Segment Tree: How It Actually Works",
     "youtube_id": "Ah-qrw-ksPI"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Data Structures & Algorithms: Binary Indexed Tree (Fenwick Tree) - Introduction and Prefix Sum",
+    "title": "The Binary Indexed Tree: Why Amazon Uses This Over Segment Trees",
+    "youtube_id": "JyRy1FcdXXw"
   }
 ]
