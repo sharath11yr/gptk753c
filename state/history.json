@@ -682,5 +682,11 @@
     "topic": "Data Structures & Algorithms: Segment Tree - Introduction and Range Query Problem",
     "title": "Why Binary Search is Faster Than Linear Search",
     "youtube_id": "vaiP5U-U9zA"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Data Structures & Algorithms: Segment Tree - Point Update and Building the Tree",
+    "title": "Point Update and Building the Segment Tree: How It Actually Works",
+    "youtube_id": "Ah-qrw-ksPI"
   }
 ]
