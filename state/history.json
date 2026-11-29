@@ -700,5 +700,11 @@
     "topic": "Data Structures & Algorithms: Binary Indexed Tree - Update and Get Prefix Sum Operations",
     "title": "Why Binary Search Beats Linear Search: The Intuition",
     "youtube_id": "s54bC0arbvQ"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Sliding Window Maximum using Deque",
+    "title": "Stock Trading & Self-Driving Cars: The Sliding Window Maximum Problem",
+    "youtube_id": "9dttoUlGiW8"
   }
 ]
