@@ -354,7 +354,31 @@
    "Segment Tree - Point Update and Building the Tree",
    "Binary Indexed Tree (Fenwick Tree) - Introduction and Prefix Sum",
    "Binary Indexed Tree - Update and Get Prefix Sum Operations",
-   "Advanced Problem: Sliding Window Maximum using Deque"
+   "Advanced Problem: Sliding Window Maximum using Deque",
+   "Graphs - Topological Sort Algorithm and Applications",
+   "Graphs - Strongly Connected Components (Kosaraju's Algorithm)",
+   "Graphs - Strongly Connected Components (Tarjan's Algorithm)",
+   "Dynamic Programming - Fibonacci Sequence and Memoization",
+   "Dynamic Programming - 0/1 Knapsack Problem",
+   "Dynamic Programming - Longest Common Subsequence",
+   "Dynamic Programming - Longest Increasing Subsequence",
+   "Advanced Trees - AVL Tree Insertion and Rotations",
+   "Advanced Trees - AVL Tree Deletion and Balancing",
+   "Advanced Trees - Red-Black Tree Properties and Insertion",
+   "Advanced Trees - Segment Tree Range Update and Lazy Propagation",
+   "Advanced Segment Tree - Range Sum and Range Minimum Query",
+   "Binary Indexed Tree - Range Update and Range Query",
+   "Trie - Compress Trie (Patricia Trie) and Memory Optimization",
+   "Tries - Longest Common Prefix and Word Abbreviation",
+   "Suffix Tree - Introduction and Building Suffix Array",
+   "Suffix Tree - Longest Repeated Substring Problem",
+   "String Algorithms - Z-Algorithm and Pattern Matching",
+   "String Algorithms - Rabin-Karp Hashing and Rolling Hash",
+   "Segment Tree - Application: Count Inversions in an Array",
+   "Binary Indexed Tree - Application: Frequency Count Problem",
+   "Advanced Problem: Maximum Subarray Sum using Divide and Conquer",
+   "Advanced Problem: Skyline Problem using Segment Tree",
+   "Course Wrap-up: Career Roadmap and Advanced Learning Paths"
   ]
  }
 }
