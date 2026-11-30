@@ -712,5 +712,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Topological Sort Algorithm and Applications",
     "title": "Topological Sort: Why Order Matters in Graphs",
     "youtube_id": "EwkdgZDwkSI"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "Data Structures & Algorithms: Graphs - Strongly Connected Components (Kosaraju's Algorithm)",
+    "title": "How to Break a Directed Graph into Pieces: Kosaraju's Algorithm",
+    "youtube_id": "YIq_UHlfsSc"
   }
 ]
