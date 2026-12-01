@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Increasing Subsequence",
     "title": "Longest Increasing Subsequence: Why DP Beats Recursion",
     "youtube_id": "Xp8xcCUbhdw"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Data Structures & Algorithms: Advanced Trees - AVL Tree Insertion and Rotations",
+    "title": "Why AVL Trees Prevent O(n) Search: The Balance Factor Trick",
+    "youtube_id": "1pGNMexOpYQ"
   }
 ]
