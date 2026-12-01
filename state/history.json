@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "topic": "Python: What is programming and why Python",
-    "title": "What is Programming and Why Python | Python Course #1",
-    "youtube_id": null
-  },
-  {
     "date": "2026-11-01",
     "topic": "Java: What is Java and how the JVM works",
     "title": "What is Java and How the JVM Works | Java Course #1",
@@ -724,5 +718,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Strongly Connected Components (Tarjan's Algorithm)",
     "title": "Tarjan's Algorithm: Why It's Better Than Kosaraju's",
     "youtube_id": "uApnlRY60Mw"
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Fibonacci Sequence and Memoization",
+    "title": "Binary Search Tree: Why Arrays Fail & How It Actually Works",
+    "youtube_id": "ZS-jtGpcG9U"
   }
 ]
