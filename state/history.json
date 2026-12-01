@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Common Subsequence",
     "title": "Longest Common Subsequence: How Plagiarism Detectors and DNA Sequencing Actually Work",
     "youtube_id": "byqpzEjE90M"
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Increasing Subsequence",
+    "title": "Longest Increasing Subsequence: Why DP Beats Recursion",
+    "youtube_id": "Xp8xcCUbhdw"
   }
 ]
