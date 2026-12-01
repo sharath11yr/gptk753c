@@ -724,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Fibonacci Sequence and Memoization",
     "title": "Binary Search Tree: Why Arrays Fail & How It Actually Works",
     "youtube_id": "ZS-jtGpcG9U"
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - 0/1 Knapsack Problem",
+    "title": "The 0/1 Knapsack Problem: Why Greedy Algorithms Fail",
+    "youtube_id": "UkFHXQVih8I"
   }
 ]
