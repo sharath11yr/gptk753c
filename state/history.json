@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - 0/1 Knapsack Problem",
     "title": "The 0/1 Knapsack Problem: Why Greedy Algorithms Fail",
     "youtube_id": "UkFHXQVih8I"
+  },
+  {
+    "date": "2026-12-01",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Common Subsequence",
+    "title": "Longest Common Subsequence: How Plagiarism Detectors and DNA Sequencing Actually Work",
+    "youtube_id": "byqpzEjE90M"
   }
 ]
