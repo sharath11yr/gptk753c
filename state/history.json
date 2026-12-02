@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "topic": "Java: What is Java and how the JVM works",
-    "title": "What is Java and How the JVM Works | Java Course #1",
-    "youtube_id": "R_WvQKpZM6k"
-  },
-  {
-    "date": "2026-11-01",
-    "topic": "Git & GitHub: What is Version Control and Why Git",
-    "title": "What is Version Control and Why Git | Git & GitHub Course #1",
-    "youtube_id": "DZg4xVIh4RY"
-  },
-  {
-    "date": "2026-11-01",
-    "topic": "DBMS: What is a database and a DBMS",
-    "title": "What is a Database and DBMS | DBMS Course #1",
-    "youtube_id": "5Q_Mf7ScQIQ"
-  },
-  {
-    "date": "2026-11-01",
-    "topic": "Operating Systems: What is an Operating System - Functions and Goals",
-    "title": "What is an Operating System - Functions and Goals | Operating Systems Course #1",
-    "youtube_id": "x6Dgs_VRxbI"
-  },
-  {
     "date": "2026-11-02",
     "topic": "Computer Networks: What is a Computer Network? An Introduction",
     "title": "What is a Computer Network? An Introduction | Computer Networks Course #1",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - AVL Tree Insertion and Rotations",
     "title": "Why AVL Trees Prevent O(n) Search: The Balance Factor Trick",
     "youtube_id": "1pGNMexOpYQ"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Data Structures & Algorithms: Advanced Trees - AVL Tree Deletion and Balancing",
+    "title": "AVL Tree Deletion: Why Balance Matters After Removing a Node",
+    "youtube_id": "sNmgCkjVPh8"
   }
 ]
