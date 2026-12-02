@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - AVL Tree Deletion and Balancing",
     "title": "AVL Tree Deletion: Why Balance Matters After Removing a Node",
     "youtube_id": "sNmgCkjVPh8"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Data Structures & Algorithms: Advanced Trees - Red-Black Tree Properties and Insertion",
+    "title": "What Happens Inside Each OSI Layer? The Real Mechanics",
+    "youtube_id": "eFgLRZylYh0"
   }
 ]
