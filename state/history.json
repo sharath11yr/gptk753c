@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - Red-Black Tree Properties and Insertion",
     "title": "What Happens Inside Each OSI Layer? The Real Mechanics",
     "youtube_id": "eFgLRZylYh0"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "Data Structures & Algorithms: Advanced Trees - Segment Tree Range Update and Lazy Propagation",
+    "title": "Why Lazy Propagation Feels Like Magic (Segment Tree Update)",
+    "youtube_id": "aZIrh-D4KKA"
   }
 ]
