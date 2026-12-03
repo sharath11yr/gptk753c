@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Binary Indexed Tree - Range Update and Range Query",
     "title": "Range Updates and Queries: Why Binary Indexed Trees Beat Segment Trees",
     "youtube_id": "kXGfFetw9I4"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Data Structures & Algorithms: Trie - Compress Trie (Patricia Trie) and Memory Optimization",
+    "title": "Why Tech Companies Use Compressed Tries (Patricia Trie)",
+    "youtube_id": "QnMuqaf86ZM"
   }
 ]
