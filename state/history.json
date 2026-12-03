@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Trie - Compress Trie (Patricia Trie) and Memory Optimization",
     "title": "Why Tech Companies Use Compressed Tries (Patricia Trie)",
     "youtube_id": "QnMuqaf86ZM"
+  },
+  {
+    "date": "2026-12-03",
+    "topic": "Data Structures & Algorithms: Tries - Longest Common Prefix and Word Abbreviation",
+    "title": "Why We Drop Constants in Big O Notation | Algorithm Growth Rates",
+    "youtube_id": "ZrknDugUVCs"
   }
 ]
