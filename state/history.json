@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: String Algorithms - Z-Algorithm and Pattern Matching",
     "title": "Why Big O Notation is Actually a Scaling Lens, Not Just Rules",
     "youtube_id": "xc-MyI6yRwA"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Data Structures & Algorithms: String Algorithms - Rabin-Karp Hashing and Rolling Hash",
+    "title": "Rabin-Karp Rolling Hash: Why It Beats The Naive Approach",
+    "youtube_id": "7mdRdyNVCm0"
   }
 ]
