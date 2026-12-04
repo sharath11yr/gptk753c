@@ -724,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Suffix Tree - Introduction and Building Suffix Array",
     "title": "How a Suffix Tree Solves the Impossible String Search",
     "youtube_id": "WqFVT5DXG3E"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Data Structures & Algorithms: Suffix Tree - Longest Repeated Substring Problem",
+    "title": "Longest Repeated Substring: How Plagiarism and DNA Matching Actually Work",
+    "youtube_id": "5mOQfpPMNNQ"
   }
 ]
