@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "topic": "Data Structures & Algorithms: Lesson 1: What are Data Structures and Algorithms",
-    "title": "What are Data Structures and Algorithms | Data Structures & Algorithms Course #1",
-    "youtube_id": "vxIfDHC_dlM"
-  },
-  {
-    "date": "2026-11-03",
-    "topic": "Python: Installing Python and writing your first program",
-    "title": "Installing Python and Writing Your First Program | Python Course #2",
-    "youtube_id": "VVGWw_w9osQ"
-  },
-  {
-    "date": "2026-11-03",
-    "topic": "Java: Setting up Java and your first program",
-    "title": "Setting Up Java and Your First Program | Java Course #2",
-    "youtube_id": "vRqkxIPZl0U"
-  },
-  {
-    "date": "2026-11-03",
-    "topic": "Git & GitHub: Installing and Configuring Git (Username and Email)",
-    "title": "Installing and Configuring Git Username and Email | Git & GitHub Course #2",
-    "youtube_id": "7_qHe0DdVDg"
-  },
-  {
     "date": "2026-11-04",
     "topic": "DBMS: Why not just files: problems DBMS solves",
     "title": "Why Not Just Files: Problems DBMS Solves | DBMS Course #2",
@@ -742,5 +718,11 @@
     "topic": "Data Structures & Algorithms: Tries - Longest Common Prefix and Word Abbreviation",
     "title": "Why We Drop Constants in Big O Notation | Algorithm Growth Rates",
     "youtube_id": "ZrknDugUVCs"
+  },
+  {
+    "date": "2026-12-04",
+    "topic": "Data Structures & Algorithms: Suffix Tree - Introduction and Building Suffix Array",
+    "title": "How a Suffix Tree Solves the Impossible String Search",
+    "youtube_id": "WqFVT5DXG3E"
   }
 ]
