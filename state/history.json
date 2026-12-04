@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: String Algorithms - Rabin-Karp Hashing and Rolling Hash",
     "title": "Rabin-Karp Rolling Hash: Why It Beats The Naive Approach",
     "youtube_id": "7mdRdyNVCm0"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Data Structures & Algorithms: Segment Tree - Application: Count Inversions in an Array",
+    "title": "Count Inversions in an Array: The Hidden Math Behind Rankings",
+    "youtube_id": "iCBwReiH2Po"
   }
 ]
