@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Maximum Subarray Sum using Divide and Conquer",
     "title": "Maximum Subarray Sum: The One Chunk of Data You Can't Miss",
     "youtube_id": "7zw6o03BZz4"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Skyline Problem using Segment Tree",
+    "title": "Skyline Problem: Can You Compute the Outline?",
+    "youtube_id": "39dUZQ2paJ8"
   }
 ]
