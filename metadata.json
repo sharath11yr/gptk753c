@@ -1,0 +1,29 @@
+{
+  "title": "Maximum Subarray Sum: The One Chunk of Data You Can't Miss",
+  "cover_text": "DIVIDE AND CONQUER",
+  "short_hook": "Find the maximum profit window in a stock price stream.",
+  "description": "Learn the Divide and Conquer paradigm to solve the Maximum Subarray Sum problem. Discover how to find the maximum contiguous segment in a sequence of numbers. In this lesson: understand the divide step, conquer recursive calls, and combine solutions using the crossing sum technique. Master the O(n log n) time complexity and O(log n) space complexity. This is lesson 74 of our complete Data Structures & Algorithms course - watch the full playlist from the beginning. Ask your doubts in the comments section below.\n\nAbout GetYr_CSE: complete computer science courses from beginner to advanced - Python, Java, Git, DBMS, OS, networks, ML and Gen AI - explained in depth with real examples. New lessons every day.\nSubscribe and turn on notifications so you never miss a video.\n\n#DataStructuresAlgorithms #programming #computerscience #DataStructuresAndAlgorithms #DivideAndConquer #MaximumSubarraySum #PythonTutorial #AlgorithmicThinking #Recursion #TimeComplexity #SpaceComplexity #SegmentSum #KadaneSAlgorithm #InterviewPreparation #GoogleInterview",
+  "hashtags": [
+    "#DataStructuresAlgorithms",
+    "#programming",
+    "#computerscience"
+  ],
+  "tags": [
+    "Data Structures and Algorithms",
+    "Divide and Conquer",
+    "Maximum Subarray Sum",
+    "Python Tutorial",
+    "Computer Science",
+    "Algorithmic Thinking",
+    "Recursion",
+    "Time Complexity",
+    "Space Complexity",
+    "Segment Sum",
+    "Kadane's Algorithm",
+    "Interview Preparation",
+    "Google Interview",
+    "Amazon Interview",
+    "Educational Coding"
+  ],
+  "playlist": "Data Structures & Algorithms Course - Beginner to Advanced"
+}
