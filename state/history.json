@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Binary Indexed Tree - Application: Frequency Count Problem",
     "title": "Binary Indexed Tree vs Segment Tree: The Real Difference",
     "youtube_id": "pBBydP6QkjY"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Maximum Subarray Sum using Divide and Conquer",
+    "title": "Maximum Subarray Sum: The One Chunk of Data You Can't Miss",
+    "youtube_id": "7zw6o03BZz4"
   }
 ]
