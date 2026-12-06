@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "topic": "Machine Learning: The Main Types of Machine Learning: Supervised vs Unsupervised vs Reinforcement",
-    "title": "Supervised vs Unsupervised vs Reinforcement Learning | Machine Learning Course #2",
-    "youtube_id": "cAgiLZmyuac"
-  },
-  {
-    "date": "2026-11-05",
-    "topic": "Generative AI: How AI Generates Text: The Intuition of Next-Token Prediction",
-    "title": "Next-Token Prediction: How AI Generates Text | Generative AI Course #2",
-    "youtube_id": "gFPghbjpUnc"
-  },
-  {
-    "date": "2026-11-05",
-    "topic": "Data Structures & Algorithms: Lesson 2: Time and Space Complexity (Big O)",
-    "title": "Time and Space Complexity (Big O) | Data Structures & Algorithms Course #2",
-    "youtube_id": "cb9zHzwZoew"
-  },
-  {
-    "date": "2026-11-05",
-    "topic": "Python: Variables and data types: Numbers",
-    "title": "Variables and Data Types: Numbers | Python Course #3",
-    "youtube_id": "O0G-k9ZSFS0"
-  },
-  {
     "date": "2026-11-06",
     "topic": "Java: Variables, data types and type casting",
     "title": "Variables, Data Types & Type Casting Explained | Java Course #3",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Course Wrap-up: Career Roadmap and Advanced Learning Paths",
     "title": "Why Some Apps Feel Instant: The Real Reason We Use Segment Trees",
     "youtube_id": "LJsSrhjtfFg"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Data Structures & Algorithms: Graphs - Bellman-Ford Algorithm and Negative Cycle Detection",
+    "title": "Bellman-Ford Algorithm: How It Detects Negative Cycles",
+    "youtube_id": "6Swo2jWglc8"
   }
 ]

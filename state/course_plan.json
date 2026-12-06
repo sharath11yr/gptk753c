@@ -378,7 +378,30 @@
    "Binary Indexed Tree - Application: Frequency Count Problem",
    "Advanced Problem: Maximum Subarray Sum using Divide and Conquer",
    "Advanced Problem: Skyline Problem using Segment Tree",
-   "Course Wrap-up: Career Roadmap and Advanced Learning Paths"
+   "Course Wrap-up: Career Roadmap and Advanced Learning Paths",
+   "Graphs - Bellman-Ford Algorithm and Negative Cycle Detection",
+   "Graphs - Single Source Shortest Path: SPFA Algorithm",
+   "Dynamic Programming - Tabulation vs Memoization Deep Dive",
+   "Dynamic Programming - Matrix Chain Multiplication",
+   "Dynamic Programming - Longest Palindromic Subsequence",
+   "Advanced Problem: Traveling Salesman Problem using Dynamic Programming",
+   "Advanced Trees - B-Tree Insertion and Deletion Operations",
+   "Advanced Trees - B+ Tree and its Database Applications",
+   "Segment Tree - Range Update and Range Query (Comprehensive)",
+   "Binary Indexed Tree - Range Update and Range Sum Query",
+   "Trie - Delete Operation and Memory Recycling",
+   "Tries - Longest Word in Dictionary using Trie",
+   "Suffix Array - Construction Algorithm (SA-12 and SA-18)",
+   "Suffix Array - Longest Common Prefix (LCP) Array Calculation",
+   "String Algorithms - Aho-Corasick Algorithm for Multi-pattern Search",
+   "Advanced Problem: Maximum Flow Problem (Ford-Fulkerson)",
+   "Advanced Problem: Minimum Cost Maximum Flow",
+   "Advanced Problem: Hill Climbing and Local Search Algorithms",
+   "Advanced Problem: N-Queens Problem using Backtracking Optimizations",
+   "Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation",
+   "Data Structures - Treap (Randomized BST) and Skip List",
+   "Data Structures - Splay Tree Operations and Amortized Analysis",
+   "Course Wrap-up: Final Project Ideas and Resource Recommendations"
   ]
  }
 }
