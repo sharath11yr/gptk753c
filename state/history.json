@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Bellman-Ford Algorithm and Negative Cycle Detection",
     "title": "Bellman-Ford Algorithm: How It Detects Negative Cycles",
     "youtube_id": "6Swo2jWglc8"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Data Structures & Algorithms: Graphs - Single Source Shortest Path: SPFA Algorithm",
+    "title": "Why SPFA Is Faster Than Bellman-Ford (Despite Same Worst-Case)",
+    "youtube_id": "abgeMF1yQ3g"
   }
 ]
