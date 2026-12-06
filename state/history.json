@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Single Source Shortest Path: SPFA Algorithm",
     "title": "Why SPFA Is Faster Than Bellman-Ford (Despite Same Worst-Case)",
     "youtube_id": "abgeMF1yQ3g"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Tabulation vs Memoization Deep Dive",
+    "title": "Why the OSI Model Actually Matters: Data Encapsulation Explained",
+    "youtube_id": "QEkAUskZgoA"
   }
 ]
