@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Tabulation vs Memoization Deep Dive",
     "title": "Why the OSI Model Actually Matters: Data Encapsulation Explained",
     "youtube_id": "QEkAUskZgoA"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Matrix Chain Multiplication",
+    "title": "Matrix Chain Multiplication: Why Order Matters (Data Structures & Algorithms)",
+    "youtube_id": "-SzUCDeyS_s"
   }
 ]
