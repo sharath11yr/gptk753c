@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "topic": "Java: Variables, data types and type casting",
-    "title": "Variables, Data Types & Type Casting Explained | Java Course #3",
-    "youtube_id": "ZCyW8-GNeaU"
-  },
-  {
-    "date": "2026-11-06",
-    "topic": "Git & GitHub: Your First Repository: init, add, and commit",
-    "title": "Your First Repository: init, add, and commit | Git & GitHub Course #3",
-    "youtube_id": "7K4Sr_pLYCM"
-  },
-  {
-    "date": "2026-11-06",
-    "topic": "DBMS: Data models and the relational model",
-    "title": "Data Models and the Relational Model | DBMS Course #3",
-    "youtube_id": "BN4vMAO_jAo"
-  },
-  {
-    "date": "2026-11-06",
-    "topic": "Operating Systems: System Calls - Interface between User and Kernel",
-    "title": "System Calls - Interface between User and Kernel | Operating Systems Course #3",
-    "youtube_id": "BaY8hOR3ZN8"
-  },
-  {
     "date": "2026-11-07",
     "topic": "Computer Networks: Network Topologies: How Devices Connect",
     "title": "Network Topologies: How Devices Connect | Computer Networks Course #3",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Matrix Chain Multiplication",
     "title": "Matrix Chain Multiplication: Why Order Matters (Data Structures & Algorithms)",
     "youtube_id": "-SzUCDeyS_s"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Palindromic Subsequence",
+    "title": "Longest Palindromic Subsequence: The DNA Palindrome Problem",
+    "youtube_id": "j9kXuogrnqQ"
   }
 ]
