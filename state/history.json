@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - B-Tree Insertion and Deletion Operations",
     "title": "Binary Search on Sorted Arrays: The Dictionary Trick | Data Structures #83",
     "youtube_id": "7MyZbiNN54s"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "Data Structures & Algorithms: Advanced Trees - B+ Tree and its Database Applications",
+    "title": "Why Every Database Uses B+ Trees (The Hidden Index Structure)",
+    "youtube_id": "qtz7dWEG-ZE"
   }
 ]
