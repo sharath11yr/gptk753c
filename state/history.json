@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Palindromic Subsequence",
     "title": "Longest Palindromic Subsequence: The DNA Palindrome Problem",
     "youtube_id": "j9kXuogrnqQ"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Traveling Salesman Problem using Dynamic Programming",
+    "title": "The Traveling Salesman Problem: Why 5 Houses Have 24 Routes",
+    "youtube_id": "8uMFTeMS_5s"
   }
 ]
