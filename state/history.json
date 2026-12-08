@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "topic": "Computer Networks: Network Topologies: How Devices Connect",
-    "title": "Network Topologies: How Devices Connect | Computer Networks Course #3",
-    "youtube_id": "2J4TfFYuX4o"
-  },
-  {
-    "date": "2026-11-07",
-    "topic": "OOP: Classes and Objects Part 1: Blueprint vs Instance",
-    "title": "Classes and Objects Part 1: Blueprint vs Instance | OOP Course #3",
-    "youtube_id": "YGwpEljH6h4"
-  },
-  {
-    "date": "2026-11-07",
-    "topic": "Machine Learning: The End-to-End Machine Learning Workflow: From Raw Data to Deployment",
-    "title": "End-to-End Machine Learning Workflow | Machine Learning Course #3",
-    "youtube_id": "cCKbOuSrvbY"
-  },
-  {
-    "date": "2026-11-07",
-    "topic": "Generative AI: Tokens and Embeddings: Turning Words into Numbers",
-    "title": "Tokens and Embeddings Explained | Generative AI Course #3",
-    "youtube_id": "b-sBVHHNe2g"
-  },
-  {
     "date": "2026-11-08",
     "topic": "Data Structures & Algorithms: Lesson 3: Arrays - Introduction and Operations",
     "title": "Arrays Introduction and Operations | Data Structures & Algorithms Course #3",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - B+ Tree and its Database Applications",
     "title": "Why Every Database Uses B+ Trees (The Hidden Index Structure)",
     "youtube_id": "qtz7dWEG-ZE"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "Data Structures & Algorithms: Segment Tree - Range Update and Range Query (Comprehensive)",
+    "title": "Range Updates & Queries: The Hotel Problem",
+    "youtube_id": "9MMDBj_MHZw"
   }
 ]
