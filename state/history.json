@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Binary Indexed Tree - Range Update and Range Sum Query",
     "title": "Binary Indexed Tree: Why It’s Faster Than Segment Tree",
     "youtube_id": "_0mO5T3jlUE"
+  },
+  {
+    "date": "2026-12-08",
+    "topic": "Data Structures & Algorithms: Trie - Delete Operation and Memory Recycling",
+    "title": "How to Delete a Word from a Trie (Without Breaking the Dictionary)",
+    "youtube_id": "4Saw_8YlQzc"
   }
 ]
