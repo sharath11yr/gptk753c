@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Suffix Array - Construction Algorithm (SA-12 and SA-18)",
     "title": "Suffix Arrays: Why They Beat Linear Search on Massive Text",
     "youtube_id": "CfU7-LJrM2w"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Data Structures & Algorithms: Suffix Array - Longest Common Prefix (LCP) Array Calculation",
+    "title": "How Suffix Arrays Actually Work: The LCP Array Secret",
+    "youtube_id": "Angl0zeDR-o"
   }
 ]
