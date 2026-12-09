@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Suffix Array - Longest Common Prefix (LCP) Array Calculation",
     "title": "How Suffix Arrays Actually Work: The LCP Array Secret",
     "youtube_id": "Angl0zeDR-o"
+  },
+  {
+    "date": "2026-12-09",
+    "topic": "Data Structures & Algorithms: String Algorithms - Aho-Corasick Algorithm for Multi-pattern Search",
+    "title": "Aho-Corasick Algorithm: How Google Searches Millions of Patterns in One Pass",
+    "youtube_id": "lq3pSFyIhGY"
   }
 ]
