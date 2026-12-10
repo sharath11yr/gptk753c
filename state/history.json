@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Maximum Flow Problem (Ford-Fulkerson)",
     "title": "Why QuickSort is the Default: The Pivot Strategy",
     "youtube_id": "91T7NLhRMxE"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Minimum Cost Maximum Flow",
+    "title": "Minimum Cost Maximum Flow: The Logistics Problem You're Not Solving",
+    "youtube_id": "UScFTwNLqmU"
   }
 ]
