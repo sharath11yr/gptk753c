@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Hill Climbing and Local Search Algorithms",
     "title": "How the OSI Model Actually Works: The Hidden Architecture of the Internet",
     "youtube_id": "FRQ6lA5KY74"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Data Structures & Algorithms: Advanced Problem: N-Queens Problem using Backtracking Optimizations",
+    "title": "Binary Search Tree Operations: Why Search is Faster Than Linear Scan",
+    "youtube_id": "qx3o2s0FC2k"
   }
 ]
