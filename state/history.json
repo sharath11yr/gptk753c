@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "topic": "How Computers Work: Hardware and Software Explained",
-    "title": "How Hardware and Software Actually Work Together",
-    "youtube_id": "h8sNGDPAc7I"
-  },
-  {
-    "date": "2026-11-09",
-    "topic": "Git and GitHub for Absolute Beginners",
-    "title": "Git and GitHub : The One Video You Need",
-    "youtube_id": "GTZZS9c73ms"
-  },
-  {
-    "date": "2026-11-09",
-    "topic": "How to Get a Job as a Software Engineer in 2026",
-    "title": "How Zero Conquered Math & Conquered the World",
-    "youtube_id": "yt8LNouPqVE"
-  },
-  {
-    "date": "2026-11-09",
-    "topic": "Python Tutorial for Beginners",
-    "title": "Why Python Still Dominates Programming in 2024",
-    "youtube_id": "X_vLBkYlkOA"
-  },
-  {
     "date": "2026-11-10",
     "topic": "C Programming Tutorial for Beginners",
     "title": "C Programming Tutorial: The Only Guide You'll Need Today",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: String Algorithms - Aho-Corasick Algorithm for Multi-pattern Search",
     "title": "Aho-Corasick Algorithm: How Google Searches Millions of Patterns in One Pass",
     "youtube_id": "lq3pSFyIhGY"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Maximum Flow Problem (Ford-Fulkerson)",
+    "title": "Why QuickSort is the Default: The Pivot Strategy",
+    "youtube_id": "91T7NLhRMxE"
   }
 ]
