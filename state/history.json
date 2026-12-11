@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation",
     "title": "How to Solve ANY Sudoku: The Backtracking Algorithm Explained",
     "youtube_id": "Q1hbn1dtSgY"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Data Structures & Algorithms: Data Structures - Treap (Randomized BST) and Skip List",
+    "title": "How Randomness Balances Trees: The Treap Secret",
+    "youtube_id": "B3RK6cYfhbQ"
   }
 ]
