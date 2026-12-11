@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Data Structures - Treap (Randomized BST) and Skip List",
     "title": "How Randomness Balances Trees: The Treap Secret",
     "youtube_id": "B3RK6cYfhbQ"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Data Structures & Algorithms: Data Structures - Splay Tree Operations and Amortized Analysis",
+    "title": "Why Splay Trees Move Themselves: The Self-Adjusting Secret",
+    "youtube_id": "2g1asG1gbLE"
   }
 ]
