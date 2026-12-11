@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "topic": "C Programming Tutorial for Beginners",
-    "title": "C Programming Tutorial: The Only Guide You'll Need Today",
-    "youtube_id": "n60FJAR_LQQ"
-  },
-  {
-    "date": "2026-11-10",
-    "topic": "Linux Commands for Beginners",
-    "title": "Linux Commands Cheat Sheet: Master the Terminal in 10 Minutes",
-    "youtube_id": "JB8QJflBbDc"
-  },
-  {
-    "date": "2026-11-10",
-    "topic": "How to crack system design interviews in 2026",
-    "title": "System Design Interview: The 5-Step Framework Google Engineers Use",
-    "youtube_id": "wRh7Q807M4A"
-  },
-  {
-    "date": "2026-11-10",
-    "topic": "How to learn coding in 2026: A complete roadmap for absolute beginners",
-    "title": "How to Learn Coding in 2026: 60% of Jobs Don't Need a Degree",
-    "youtube_id": "JyiFKfb2LbY"
-  },
-  {
     "date": "2026-11-11",
     "topic": "SQL Interview Questions and Answers",
     "title": "What Happens When You LIKE '%abc'? The SQL Interview Question That Stumps 70%",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: N-Queens Problem using Backtracking Optimizations",
     "title": "Binary Search Tree Operations: Why Search is Faster Than Linear Scan",
     "youtube_id": "qx3o2s0FC2k"
+  },
+  {
+    "date": "2026-12-11",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation",
+    "title": "How to Solve ANY Sudoku: The Backtracking Algorithm Explained",
+    "youtube_id": "Q1hbn1dtSgY"
   }
 ]
