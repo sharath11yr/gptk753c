@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Single Source Shortest Path: SPFA Algorithm (Shortest Path Faster Algorithm) Part 1: Intuition and Implementation",
     "title": "SPFA Algorithm vs Bellman-Ford: Why It's 2x Faster",
     "youtube_id": "xfpo9O5D8D4"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Data Structures & Algorithms: Graphs - Single Source Shortest Path: SPFA Algorithm Part 2: Performance Comparison and Practical Optimizations",
+    "title": "Why SPFA Is Unreliable: Performance Comparison & Real Optimizations",
+    "youtube_id": "oC2jufpEaj4"
   }
 ]
