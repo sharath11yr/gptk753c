@@ -401,7 +401,32 @@
    "Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation",
    "Data Structures - Treap (Randomized BST) and Skip List",
    "Data Structures - Splay Tree Operations and Amortized Analysis",
-   "Course Wrap-up: Final Project Ideas and Resource Recommendations"
+   "Course Wrap-up: Final Project Ideas and Resource Recommendations",
+   "Graphs - Bellman-Ford Algorithm and Negative Cycle Detection Part 2: Path Reconstruction and Complexity Analysis",
+   "Graphs - Single Source Shortest Path: SPFA Algorithm (Shortest Path Faster Algorithm) Part 1: Intuition and Implementation",
+   "Graphs - Single Source Shortest Path: SPFA Algorithm Part 2: Performance Comparison and Practical Optimizations",
+   "Dynamic Programming - Tabulation vs Memoization Deep Dive Part 2: Template Patterns and Code Optimization",
+   "Dynamic Programming - Matrix Chain Multiplication Part 2: Space Optimization and Production Order",
+   "Dynamic Programming - Longest Palindromic Subsequence Part 2: Reconstruction of the Subsequence",
+   "Advanced Trees - B-Tree Insertion and Deletion Operations Part 2: Splitting and Merging Nodes",
+   "Advanced Trees - B+ Tree and its Database Applications Part 2: Range Queries and Leaf Linked List",
+   "Segment Tree - Range Update and Range Query (Comprehensive) Part 2: Lazy Propagation Deep Dive",
+   "Binary Indexed Tree - Range Update and Range Sum Query Part 2: Difference Array Technique Explained",
+   "Trie - Delete Operation and Memory Recycling Part 2: Garbage Collection and Node Reuse",
+   "Tries - Longest Word in Dictionary using Trie Part 2: Handling Ties and Lexicographical Order",
+   "Suffix Tree - Introduction and Building Suffix Array Part 2: LCP Array Construction Algorithms",
+   "Suffix Array - Longest Common Prefix (LCP) Array Calculation Part 2: Kasai's Algorithm Details",
+   "String Algorithms - Aho-Corasick Algorithm for Multi-pattern Search Part 2: Building the Failure Links",
+   "Advanced Problem: Maximum Flow Problem (Ford-Fulkerson) Part 2: Edmonds-Karp Implementation",
+   "Advanced Problem: Minimum Cost Maximum Flow Part 2: Successive Shortest Path Algorithm",
+   "Advanced Problem: Hill Climbing and Local Search Algorithms Part 2: Simulated Annealing and Genetic Algorithms",
+   "Advanced Problem: N-Queens Problem using Backtracking Optimizations Part 2: Bitmask and Pruning Techniques",
+   "Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation Part 2: Constraint Propagation Strategies",
+   "Data Structures - Treap (Randomized BST) and Skip List Part 2: Complexity Analysis and Comparison",
+   "Data Structures - Splay Tree Operations and Amortized Analysis Part 2: Splay Operation Scenarios",
+   "Course Wrap-up: Final Project Ideas and Resource Recommendations Part 2: Portfolio Building and Contributions",
+   "Advanced Trees - AVL Tree Insertion and Rotations Part 2: Double Rotations and Rebalancing Cases",
+   "Advanced Trees - AVL Tree Deletion and Balancing Part 2: Complex Deletion Scenarios"
   ]
  }
 }
