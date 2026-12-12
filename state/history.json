@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Single Source Shortest Path: SPFA Algorithm Part 2: Performance Comparison and Practical Optimizations",
     "title": "Why SPFA Is Unreliable: Performance Comparison & Real Optimizations",
     "youtube_id": "oC2jufpEaj4"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Tabulation vs Memoization Deep Dive Part 2: Template Patterns and Code Optimization",
+    "title": "DP Templates: Tabulation vs Memoization Patterns | Data Structures & Algorithms Course #103",
+    "youtube_id": "Jjuj6N4mFnM"
   }
 ]
