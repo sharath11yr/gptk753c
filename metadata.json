@@ -1,0 +1,29 @@
+{
+  "title": "Why SPFA Is Unreliable: Performance Comparison & Real Optimizations",
+  "cover_text": "SPFA PERFORMANCE",
+  "short_hook": "Compare SPFA speed vs Bellman-Ford and learn practical optimizations.",
+  "description": "Learn how SPFA performs in real-world scenarios. We compare its speed and memory usage against other methods and look at why it can sometimes slow down unexpectedly. In this lesson: 1) Why SPFA matters for routing and networks. 2) The intuition behind queue-based relaxation. 3) Step-by-step walkthrough of the algorithm. 4) Memory and time complexity analysis. 5) Common mistakes and real-world applications. This is lesson 102 of our complete Data Structures & Algorithms course - watch the full playlist from the beginning.\n\nAbout GetYr_CSE: complete computer science courses from beginner to advanced - Python, Java, Git, DBMS, OS, networks, ML and Gen AI - explained in depth with real examples. New lessons every day.\nSubscribe and turn on notifications so you never miss a video.\n\n#DataStructuresAlgorithms #programming #computerscience #DataStructures #algorithms #spfa #bellmanford #ShortestPath #GraphTheory #python #CodingInterview #performance #optimization #QueueAlgorithm #NegativeWeights",
+  "hashtags": [
+    "#DataStructuresAlgorithms",
+    "#programming",
+    "#computerscience"
+  ],
+  "tags": [
+    "data structures",
+    "algorithms",
+    "spfa",
+    "bellman-ford",
+    "shortest path",
+    "graph theory",
+    "python",
+    "coding interview",
+    "performance",
+    "optimization",
+    "computer science",
+    "queue algorithm",
+    "negative weights",
+    "complexity analysis",
+    "educational"
+  ],
+  "playlist": "Data Structures & Algorithms Course - Beginner to Advanced"
+}

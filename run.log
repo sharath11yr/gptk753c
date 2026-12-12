@@ -1,0 +1,130 @@
+2026-12-12 13:03:42,445 INFO Already scheduled: ['2026-11-09T12:00:00+05:30', '2026-11-09T15:00:00+05:30', '2026-11-09T18:00:00+05:30', '2026-11-10T12:00:00+05:30', '2026-11-10T15:00:00+05:30', '2026-11-10T18:00:00+05:30', '2026-11-11T12:00:00+05:30', '2026-11-11T18:00:00+05:30', '2026-11-12T12:00:00+05:30', '2026-11-12T18:00:00+05:30', '2026-11-13T12:00:00+05:30', '2026-11-13T18:00:00+05:30', '2026-11-14T12:00:00+05:30', '2026-11-14T18:00:00+05:30', '2026-11-15T12:00:00+05:30', '2026-11-15T18:00:00+05:30', '2026-11-16T12:00:00+05:30']
+2026-12-12 13:03:42,449 INFO Next lesson: Data Structures & Algorithms #102 - Graphs - Single Source Shortest Path: SPFA Algorithm Part 2: Performance Comparison and Practical Optimizations
+2026-12-12 13:04:00,987 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-12 13:04:18,646 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-12 13:04:18,646 INFO Review fix: The script states that SPFA checks 'if v is not already sitting in the queue' before pushing. However, the provided code example does not implement this check, and the code snippet is missing entirely from the script. This is a critical omission as skipping this check defeats the algorithm's optimization and can lead to exponential time complexity.
+2026-12-12 13:04:18,646 INFO Review fix: The script claims SPFA's average time complexity is O(E). While common, this is not guaranteed. The worst-case time complexity is O(V*E), which occurs with specific negative weight graphs. Stating O(E) as the average without qualifying it can mislead students about performance guarantees.
+2026-12-12 13:04:18,646 INFO Review fix: The script compares SPFA to Dijkstra, stating Dijkstra is 'often faster than SPFA for graphs with non-negative weights.' While true, the reasoning 'because Dijkstra always picks the globally closest unvisited node' is slightly imprecise. Dijkstra's speed advantage comes from its priority queue structure guaranteeing O((V+E) log V) time, whereas SPFA's performance varies. The comparison should be more precise.
+2026-12-12 13:04:18,646 INFO Review fix: The 'Step-by-step flow' paragraph describes pushing a neighbor 'v into the queue, but only if v is not already sitting in the queue.' The subsequent example walkthrough performs this check correctly in description, but the provided code is still missing. The narrative and code must align.
+2026-12-12 13:04:18,646 INFO Review fix: The teaser for the next lesson says 'We will leave graphs behind and dive into Dynamic Programming'. Dynamic Programming is a methodological approach, not a data structure or algorithm category in the same sense as Graphs. While the transition is common in curricula, the phrasing could be slightly jarring. However, keeping the structure as requested, this is a minor stylistic note rather than a factual error about the current topic.
+2026-12-12 13:04:21,088 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-12 13:04:21,162 WARNING Search suggestions failed: Expecting value: line 1 column 1 (char 0)
+2026-12-12 13:04:21,667 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-12 13:04:21,667 INFO Title polished: SPFA Algorithm Performance Comparison and Practical Optimizations | Data Structures & Algorithms Course #102 -> Why SPFA Is Unreliable: Performance Comparison & Real Optimizations
+2026-12-12 13:04:21,668 INFO YouTube title: Why SPFA Is Unreliable: Performance Comparison & Real Optimizations
+2026-12-12 13:04:23,452 INFO Created notebook 84707e9b-5e0f-44c2-b4d1-a58b71273fb8
+2026-12-12 13:04:31,520 INFO Script added as source
+2026-12-12 13:04:35,834 INFO Started cinematic video generation (task 669ab251-0c84-4ddc-af9b-3b4ba379b313)
+2026-12-12 13:04:35,835 INFO Waiting for cinematic video (can take 30+ minutes)
+2026-12-12 13:27:13,813 INFO Downloaded cinematic video to output/video_raw.mp4
+2026-12-12 13:27:17,896 INFO Started NotebookLM Short (task bfe88066-3a19-4091-a5b5-14c445bbdc05)
+2026-12-12 13:40:39,392 INFO Downloaded NotebookLM Short to output/short_raw.mp4
+2026-12-12 13:40:42,448 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-12 13:40:44,105 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-12 13:40:45,109 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-12 13:41:08,513 INFO Watermark removal: 2%
+2026-12-12 13:41:13,519 INFO Watermark removal: 3%
+2026-12-12 13:41:18,525 INFO Watermark removal: 4%
+2026-12-12 13:41:23,531 INFO Watermark removal: 5%
+2026-12-12 13:41:28,536 INFO Watermark removal: 7%
+2026-12-12 13:41:33,542 INFO Watermark removal: 9%
+2026-12-12 13:41:38,547 INFO Watermark removal: 11%
+2026-12-12 13:41:43,552 INFO Watermark removal: 13%
+2026-12-12 13:41:48,559 INFO Watermark removal: 15%
+2026-12-12 13:41:53,863 INFO Watermark removal: 17%
+2026-12-12 13:41:58,869 INFO Watermark removal: 19%
+2026-12-12 13:42:03,874 INFO Watermark removal: 20%
+2026-12-12 13:42:08,879 INFO Watermark removal: 23%
+2026-12-12 13:42:13,884 INFO Watermark removal: 24%
+2026-12-12 13:42:18,889 INFO Watermark removal: 26%
+2026-12-12 13:42:23,895 INFO Watermark removal: 27%
+2026-12-12 13:42:28,901 INFO Watermark removal: 28%
+2026-12-12 13:42:33,906 INFO Watermark removal: 30%
+2026-12-12 13:42:38,911 INFO Watermark removal: 32%
+2026-12-12 13:42:43,915 INFO Watermark removal: 33%
+2026-12-12 13:42:48,920 INFO Watermark removal: 35%
+2026-12-12 13:42:54,261 INFO Watermark removal: 37%
+2026-12-12 13:42:59,266 INFO Watermark removal: 39%
+2026-12-12 13:43:04,271 INFO Watermark removal: 40%
+2026-12-12 13:43:09,276 INFO Watermark removal: 43%
+2026-12-12 13:43:14,281 INFO Watermark removal: 44%
+2026-12-12 13:43:19,286 INFO Watermark removal: 46%
+2026-12-12 13:43:24,291 INFO Watermark removal: 48%
+2026-12-12 13:43:29,295 INFO Watermark removal: 50%
+2026-12-12 13:43:34,301 INFO Watermark removal: 52%
+2026-12-12 13:43:39,306 INFO Watermark removal: 54%
+2026-12-12 13:43:44,311 INFO Watermark removal: 55%
+2026-12-12 13:43:49,316 INFO Watermark removal: 57%
+2026-12-12 13:43:54,620 INFO Watermark removal: 59%
+2026-12-12 13:43:59,625 INFO Watermark removal: 61%
+2026-12-12 13:44:04,630 INFO Watermark removal: 63%
+2026-12-12 13:44:09,635 INFO Watermark removal: 65%
+2026-12-12 13:44:14,641 INFO Watermark removal: 66%
+2026-12-12 13:44:19,646 INFO Watermark removal: 67%
+2026-12-12 13:44:24,651 INFO Watermark removal: 69%
+2026-12-12 13:44:29,656 INFO Watermark removal: 70%
+2026-12-12 13:44:34,662 INFO Watermark removal: 71%
+2026-12-12 13:44:39,668 INFO Watermark removal: 73%
+2026-12-12 13:44:44,673 INFO Watermark removal: 75%
+2026-12-12 13:44:49,678 INFO Watermark removal: 76%
+2026-12-12 13:44:54,978 INFO Watermark removal: 78%
+2026-12-12 13:44:59,983 INFO Watermark removal: 79%
+2026-12-12 13:45:04,987 INFO Watermark removal: 81%
+2026-12-12 13:45:09,993 INFO Watermark removal: 83%
+2026-12-12 13:45:14,999 INFO Watermark removal: 85%
+2026-12-12 13:45:20,004 INFO Watermark removal: 87%
+2026-12-12 13:45:25,008 INFO Watermark removal: 88%
+2026-12-12 13:45:30,014 INFO Watermark removal: 90%
+2026-12-12 13:45:35,020 INFO Watermark removal: 93%
+2026-12-12 13:45:40,025 INFO Watermark removal: 95%
+2026-12-12 13:45:45,030 INFO Watermark removal: 97%
+2026-12-12 13:45:50,034 INFO Clicking 'Download Clean Video'
+2026-12-12 13:45:58,443 INFO Downloaded clean video after 313s
+2026-12-12 13:45:58,616 INFO Website result: {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 325.984943, 'has_audio': True} (original {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 329.026757, 'has_audio': True})
+2026-12-12 13:45:58,666 INFO Adding channel name watermark: GetYr_CSE
+2026-12-12 13:48:36,874 INFO Added intro + video_final_main + outro
+2026-12-12 13:48:36,874 INFO Edited video saved to output/video_final.mp4
+2026-12-12 13:48:37,024 INFO Thumbnail candidate at 0.5s: detail 19.4
+2026-12-12 13:48:37,179 INFO Thumbnail candidate at 1.0s: detail 19.4
+2026-12-12 13:48:37,339 INFO Thumbnail candidate at 1.5s: detail 19.4
+2026-12-12 13:48:37,504 INFO Thumbnail candidate at 2.0s: detail 19.4
+2026-12-12 13:48:37,677 INFO Thumbnail candidate at 2.5s: detail 19.4
+2026-12-12 13:48:37,863 INFO Thumbnail candidate at 3.0s: detail 19.4
+2026-12-12 13:48:38,055 INFO Thumbnail candidate at 3.5s: detail 19.4
+2026-12-12 13:48:38,257 INFO Thumbnail candidate at 4.0s: detail 19.4
+2026-12-12 13:48:38,452 INFO Thumbnail candidate at 5.0s: detail 13.3
+2026-12-12 13:48:38,507 INFO Thumbnail taken from the video at 2.0s -> output/thumbnail.jpg
+2026-12-12 13:48:40,570 INFO Upload 22%
+2026-12-12 13:48:40,969 INFO Upload 45%
+2026-12-12 13:48:41,384 INFO Upload 68%
+2026-12-12 13:48:41,793 INFO Upload 91%
+2026-12-12 13:48:42,483 INFO Uploaded: https://youtu.be/oC2jufpEaj4 (public)
+2026-12-12 13:48:45,450 INFO Thumbnail set
+2026-12-12 13:48:46,855 INFO Added to playlist: Data Structures & Algorithms Course - Beginner to Advanced
+2026-12-12 13:48:49,659 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-12 13:48:51,332 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-12 13:48:52,336 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-12 13:49:00,676 INFO Watermark removal: 4%
+2026-12-12 13:49:05,682 INFO Watermark removal: 12%
+2026-12-12 13:49:10,687 INFO Watermark removal: 18%
+2026-12-12 13:49:15,692 INFO Watermark removal: 24%
+2026-12-12 13:49:20,699 INFO Watermark removal: 32%
+2026-12-12 13:49:25,704 INFO Watermark removal: 39%
+2026-12-12 13:49:30,711 INFO Watermark removal: 45%
+2026-12-12 13:49:35,716 INFO Watermark removal: 52%
+2026-12-12 13:49:40,721 INFO Watermark removal: 59%
+2026-12-12 13:49:45,728 INFO Watermark removal: 66%
+2026-12-12 13:49:50,734 INFO Watermark removal: 73%
+2026-12-12 13:49:55,739 INFO Watermark removal: 80%
+2026-12-12 13:50:01,052 INFO Watermark removal: 87%
+2026-12-12 13:50:06,057 INFO Watermark removal: 94%
+2026-12-12 13:50:11,061 INFO Clicking 'Download Clean Video'
+2026-12-12 13:50:19,103 INFO Downloaded clean video after 86s
+2026-12-12 13:50:19,288 INFO Website result: {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 78.111927, 'has_audio': True} (original {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 81.153741, 'has_audio': True})
+2026-12-12 13:50:39,956 INFO Using NotebookLM's Short (watermark removed)
+2026-12-12 13:50:41,661 INFO Uploaded: https://youtu.be/uNcmH-L0KrQ (public)
+2026-12-12 13:50:41,662 INFO Short uploaded: https://youtu.be/uNcmH-L0KrQ
+2026-12-12 13:52:02,650 WARNING Instagram direct upload failed: Instagram upload failed (400): {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} - trying the public-link method
+2026-12-12 13:53:12,036 INFO Instagram Reel posted via link (id 18141687970730713)
+2026-12-12 13:53:13,766 INFO Done: Why SPFA Is Unreliable: Performance Comparison & Real Optimizations
+2026-12-12 13:53:16,945 INFO Deleted old NotebookLM notebook 84707e9b-5e0f-44c2-b4d1-a58b71273fb8
