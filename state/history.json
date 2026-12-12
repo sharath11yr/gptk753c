@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Graphs - Bellman-Ford Algorithm and Negative Cycle Detection Part 2: Path Reconstruction and Complexity Analysis",
     "title": "Why Bellman-Ford Beats Dijkstra (Negative Cycles & Paths)",
     "youtube_id": "0T-dkodP0Lk"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Data Structures & Algorithms: Graphs - Single Source Shortest Path: SPFA Algorithm (Shortest Path Faster Algorithm) Part 1: Intuition and Implementation",
+    "title": "SPFA Algorithm vs Bellman-Ford: Why It's 2x Faster",
+    "youtube_id": "xfpo9O5D8D4"
   }
 ]
