@@ -742,5 +742,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - B-Tree Insertion and Deletion Operations Part 2: Splitting and Merging Nodes",
     "title": "B-Tree Insertion Splitting: What Really Happens to Nodes Part 2",
     "youtube_id": "ySWVBin8Ies"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "Data Structures & Algorithms: Advanced Trees - B+ Tree and its Database Applications Part 2: Range Queries and Leaf Linked List",
+    "title": "Why Database Billions Use B+ Trees for Instant Range Queries",
+    "youtube_id": "hpTUr0yFqcs"
   }
 ]
