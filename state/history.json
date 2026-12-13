@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "topic": "Linux Commands for Ethical Hacking and Cybersecurity Basics",
-    "title": "Linux Commands for Ethical Hacking | Top 10 Terminal Commands",
-    "youtube_id": "w3ND_qBknJk"
-  },
-  {
-    "date": "2026-11-12",
-    "topic": "How AI Agents Work: The Complete Beginner's Guide",
-    "title": "AI Agents Explained: Why 60% of Budgets Are Shifting to Auto-Tasking",
-    "youtube_id": "4mCDWyH8BLg"
-  },
-  {
-    "date": "2026-11-12",
-    "topic": "Placement Preparation for CSE",
-    "title": "Placement Preparation for CSE: The CAR Method to Crack Any Interview",
-    "youtube_id": "w2wq8S90Rp0"
-  },
-  {
-    "date": "2026-11-12",
-    "topic": "dbms vishvadeep gothi",
-    "title": "dbms vishvadeep gothi: Why Apps Load Instantly (The Hidden Database Engine)",
-    "youtube_id": "d2YKd2ITUFI"
-  },
-  {
     "date": "2026-11-13",
     "topic": "Examples and use cases of autonomous AI agents",
     "title": "AI Agents Examples: How They Save Companies 30% Costs",
@@ -748,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Tabulation vs Memoization Deep Dive Part 2: Template Patterns and Code Optimization",
     "title": "DP Templates: Tabulation vs Memoization Patterns | Data Structures & Algorithms Course #103",
     "youtube_id": "Jjuj6N4mFnM"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Matrix Chain Multiplication Part 2: Space Optimization and Production Order",
+    "title": "Space Optimization & Production Order in Matrix Chain Multiplication",
+    "youtube_id": "lqFLXhbPa-w"
   }
 ]
