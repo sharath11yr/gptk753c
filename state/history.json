@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Palindromic Subsequence Part 2: Reconstruction of the Subsequence",
     "title": "How to Reconstruct the Longest Palindromic Subsequence",
     "youtube_id": "lMzsD9HQ2f8"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Data Structures & Algorithms: Advanced Trees - B-Tree Insertion and Deletion Operations Part 2: Splitting and Merging Nodes",
+    "title": "B-Tree Insertion Splitting: What Really Happens to Nodes Part 2",
+    "youtube_id": "ySWVBin8Ies"
   }
 ]
