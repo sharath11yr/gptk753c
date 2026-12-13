@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Dynamic Programming - Matrix Chain Multiplication Part 2: Space Optimization and Production Order",
     "title": "Space Optimization & Production Order in Matrix Chain Multiplication",
     "youtube_id": "lqFLXhbPa-w"
+  },
+  {
+    "date": "2026-12-13",
+    "topic": "Data Structures & Algorithms: Dynamic Programming - Longest Palindromic Subsequence Part 2: Reconstruction of the Subsequence",
+    "title": "How to Reconstruct the Longest Palindromic Subsequence",
+    "youtube_id": "lMzsD9HQ2f8"
   }
 ]
