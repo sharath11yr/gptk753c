@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "topic": "Examples and use cases of autonomous AI agents",
-    "title": "AI Agents Examples: How They Save Companies 30% Costs",
-    "youtube_id": "4k_rkAj-ctY"
-  },
-  {
-    "date": "2026-11-13",
-    "topic": "How computers work from scratch",
-    "title": "How Computers Work: The Magic School Bus Guide to Binary & Circuits",
-    "youtube_id": "0UceLham-kw"
-  },
-  {
-    "date": "2026-11-13",
-    "topic": "How to use VS Code debugger effectively",
-    "title": "VS Code Debugger: 3 Tricks to Stop Guessing & Fix Bugs Fast",
-    "youtube_id": "wj4rE21h1-o"
-  },
-  {
-    "date": "2026-11-13",
-    "topic": "Linear Regression Explained for Beginners",
-    "title": "ChatGPT Astro: The Lemonade Stand AI Secret",
-    "youtube_id": "dopz3Mdq7go"
-  },
-  {
-    "date": "2026-11-13",
-    "topic": "DSA Elite Roadmap: From Beginner to Interview Ready",
-    "title": "LeetCode Problems: The 90% Mistake Beginners Make",
-    "youtube_id": "V1BcE4YYsYo"
-  },
-  {
     "date": "2026-11-14",
     "topic": "DSA Dynamic Programming Patterns",
     "title": "LeetCode Dynamic Programming: 5 Patterns to Solve 80% of Interview Problems",
@@ -748,5 +718,11 @@
     "topic": "Data Structures & Algorithms: Advanced Trees - B+ Tree and its Database Applications Part 2: Range Queries and Leaf Linked List",
     "title": "Why Database Billions Use B+ Trees for Instant Range Queries",
     "youtube_id": "hpTUr0yFqcs"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "Data Structures & Algorithms: Segment Tree - Range Update and Range Query (Comprehensive) Part 2: Lazy Propagation Deep Dive",
+    "title": "Lazy Propagation: The Secret to Instant Segment Tree Updates",
+    "youtube_id": "lEwyokM5ZKI"
   }
 ]
