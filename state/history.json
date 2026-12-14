@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Binary Indexed Tree - Range Update and Range Sum Query Part 2: Difference Array Technique Explained",
     "title": "Range Updates & Range Queries: The BIT Trick You're Not Using",
     "youtube_id": "CIJFO3yBvd0"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "Data Structures & Algorithms: Trie - Delete Operation and Memory Recycling Part 2: Garbage Collection and Node Reuse",
+    "title": "How to Delete a Trie Without Wasting Memory",
+    "youtube_id": "04VIs7z9-cQ"
   }
 ]
