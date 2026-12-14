@@ -724,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Segment Tree - Range Update and Range Query (Comprehensive) Part 2: Lazy Propagation Deep Dive",
     "title": "Lazy Propagation: The Secret to Instant Segment Tree Updates",
     "youtube_id": "lEwyokM5ZKI"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "Data Structures & Algorithms: Binary Indexed Tree - Range Update and Range Sum Query Part 2: Difference Array Technique Explained",
+    "title": "Range Updates & Range Queries: The BIT Trick You're Not Using",
+    "youtube_id": "CIJFO3yBvd0"
   }
 ]
