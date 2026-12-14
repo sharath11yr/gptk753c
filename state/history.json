@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Trie - Delete Operation and Memory Recycling Part 2: Garbage Collection and Node Reuse",
     "title": "How to Delete a Trie Without Wasting Memory",
     "youtube_id": "04VIs7z9-cQ"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Data Structures & Algorithms: Tries - Longest Word in Dictionary using Trie Part 2: Handling Ties and Lexicographical Order",
+    "title": "How Tries Power Auto-Complete and Spell-Checkers",
+    "youtube_id": "C4t3_InSYMc"
   }
 ]
