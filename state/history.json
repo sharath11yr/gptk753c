@@ -724,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Suffix Tree - Introduction and Building Suffix Array Part 2: LCP Array Construction Algorithms",
     "title": "How to Find the Longest Repeated Substring in DNA (LCP Array Explained)",
     "youtube_id": "znvfJZoLf2s"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Data Structures & Algorithms: Suffix Array - Longest Common Prefix (LCP) Array Calculation Part 2: Kasai's Algorithm Details",
+    "title": "Kasai's Algorithm: The Hidden Logic Behind Suffix Arrays",
+    "youtube_id": "a8KDWXaOpJ8"
   }
 ]
