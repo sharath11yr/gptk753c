@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "topic": "DSA Dynamic Programming Patterns",
-    "title": "LeetCode Dynamic Programming: 5 Patterns to Solve 80% of Interview Problems",
-    "youtube_id": "sNZcxjSw6NE"
-  },
-  {
-    "date": "2026-11-14",
-    "topic": "LeetCode 150 Problems Complete Roadmap",
-    "title": "LeetCode 150: The Complete Roadmap to Get Hired (Step-by-Step)",
-    "youtube_id": "F5g5wiMXs7M"
-  },
-  {
-    "date": "2026-11-14",
-    "topic": "How ChatGPT actually works behind the scenes",
-    "title": "How ChatGPT Turns Text Into Answers: The Hidden Architecture",
-    "youtube_id": "DbhrUTkK59o"
-  },
-  {
-    "date": "2026-11-14",
-    "topic": "Projects for Resume in Finance",
-    "title": "3 Coding Projects Recruiters Want for Finance Resumes",
-    "youtube_id": "kQl3Cz_J65M"
-  },
-  {
     "date": "2026-11-15",
     "topic": "dsarm elite",
     "title": "dsarm Elite: The Hidden Roadmap That Gets You Hired in Cybersecurity",
@@ -742,5 +718,11 @@
     "topic": "Data Structures & Algorithms: Tries - Longest Word in Dictionary using Trie Part 2: Handling Ties and Lexicographical Order",
     "title": "How Tries Power Auto-Complete and Spell-Checkers",
     "youtube_id": "C4t3_InSYMc"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Data Structures & Algorithms: Suffix Tree - Introduction and Building Suffix Array Part 2: LCP Array Construction Algorithms",
+    "title": "How to Find the Longest Repeated Substring in DNA (LCP Array Explained)",
+    "youtube_id": "znvfJZoLf2s"
   }
 ]
