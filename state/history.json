@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: String Algorithms - Aho-Corasick Algorithm for Multi-pattern Search Part 2: Building the Failure Links",
     "title": "How Failure Links Actually Work: The Hidden Cost of Aho-Corasick",
     "youtube_id": "Vh3EpEx4j8s"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Maximum Flow Problem (Ford-Fulkerson) Part 2: Edmonds-Karp Implementation",
+    "title": "Maximum Flow Problem: Edmonds-Karp Algorithm Explained",
+    "youtube_id": "hP_bnz6IorQ"
   }
 ]
