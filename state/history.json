@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "topic": "dsarm elite",
-    "title": "dsarm Elite: The Hidden Roadmap That Gets You Hired in Cybersecurity",
-    "youtube_id": "T6JOEXAOhLY"
-  },
-  {
-    "date": "2026-11-15",
-    "topic": "VS Code Claude AI Code Assistant",
-    "title": "VS Code Claude Code Setup: Stop Copy-Pasting Forever",
-    "youtube_id": "waGypPfNjbg"
-  },
-  {
-    "date": "2026-11-15",
-    "topic": "How AI Works with Water",
-    "title": "How AI Works With Water: The Hidden Cooling Cost Revealed",
-    "youtube_id": "hAWEEBUXIiU"
-  },
-  {
-    "date": "2026-11-15",
-    "topic": "dsa course using python",
-    "title": "DSA Course Python: Why 80% Quit Before Their First Interview",
-    "youtube_id": "Um2tbtyhvxQ"
-  },
-  {
     "date": "2026-11-16",
     "topic": "Software engineer projects for portfolio",
     "title": "Projects for Resume Software Engineer: The ONE Project That Gets You Hired",
@@ -742,5 +718,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Maximum Flow Problem (Ford-Fulkerson) Part 2: Edmonds-Karp Implementation",
     "title": "Maximum Flow Problem: Edmonds-Karp Algorithm Explained",
     "youtube_id": "hP_bnz6IorQ"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Minimum Cost Maximum Flow Part 2: Successive Shortest Path Algorithm",
+    "title": "Minimum Cost Maximum Flow: The Hidden Cost of Shipping Goods",
+    "youtube_id": "jRT_G0BS_9c"
   }
 ]
