@@ -724,5 +724,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Minimum Cost Maximum Flow Part 2: Successive Shortest Path Algorithm",
     "title": "Minimum Cost Maximum Flow: The Hidden Cost of Shipping Goods",
     "youtube_id": "jRT_G0BS_9c"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Hill Climbing and Local Search Algorithms Part 2: Simulated Annealing and Genetic Algorithms",
+    "title": "Simulated Annealing vs Genetic Algorithms: Which Optimization Technique Actually Wins?",
+    "youtube_id": "MZuntPGzdvk"
   }
 ]
