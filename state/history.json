@@ -730,5 +730,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Hill Climbing and Local Search Algorithms Part 2: Simulated Annealing and Genetic Algorithms",
     "title": "Simulated Annealing vs Genetic Algorithms: Which Optimization Technique Actually Wins?",
     "youtube_id": "MZuntPGzdvk"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Data Structures & Algorithms: Advanced Problem: N-Queens Problem using Backtracking Optimizations Part 2: Bitmask and Pruning Techniques",
+    "title": "How to Solve the N-Queens Problem Without Checking Every Square",
+    "youtube_id": "kF3q75XXQyU"
   }
 ]
