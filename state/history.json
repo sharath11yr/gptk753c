@@ -736,5 +736,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: N-Queens Problem using Backtracking Optimizations Part 2: Bitmask and Pruning Techniques",
     "title": "How to Solve the N-Queens Problem Without Checking Every Square",
     "youtube_id": "kF3q75XXQyU"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Data Structures & Algorithms: Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation Part 2: Constraint Propagation Strategies",
+    "title": "How Constraint Propagation Solves Sudoku in Milliseconds",
+    "youtube_id": "1zCp72eWWjc"
   }
 ]
