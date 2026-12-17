@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "topic": "Software engineer projects for portfolio",
-    "title": "Projects for Resume Software Engineer: The ONE Project That Gets You Hired",
-    "youtube_id": "224XTBeHUe0"
-  },
-  {
-    "date": "2026-11-16",
-    "topic": "java xp farm",
-    "title": "Java XP Farm? Why Beginners Choose C Projects to Get Hired",
-    "youtube_id": "DT7UsDpKWZA"
-  },
-  {
-    "date": "2026-11-16",
-    "topic": "Best programming language to learn in 2026",
-    "title": "Why Perl Developers Are Struggling in 2026",
-    "youtube_id": "6DUIjzYPN64"
-  },
-  {
-    "date": "2026-11-16",
-    "topic": "Linux Commands Cheat Sheet",
-    "title": "Linux Commands Cheat Sheet: 10 Commands for 90% of System Tasks",
-    "youtube_id": "bimgKo4UqI4"
-  },
-  {
     "date": "2026-11-17",
     "topic": "Python Tutorial for Absolute Beginners",
     "title": "Python Cowboy: Install Python & Code Efficiently in 2024",
@@ -742,5 +718,11 @@
     "topic": "Data Structures & Algorithms: Advanced Problem: Sudoku Solver using Backtracking and Constraint Propagation Part 2: Constraint Propagation Strategies",
     "title": "How Constraint Propagation Solves Sudoku in Milliseconds",
     "youtube_id": "1zCp72eWWjc"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Data Structures & Algorithms: Data Structures - Treap (Randomized BST) and Skip List Part 2: Complexity Analysis and Comparison",
+    "title": "Binary Trees: Memory, Navigation & The Hidden Complexity",
+    "youtube_id": "f0Q0Gax79g0"
   }
 ]
