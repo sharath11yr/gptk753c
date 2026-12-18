@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "topic": "Python Tutorial for Absolute Beginners",
-    "title": "Python Cowboy: Install Python & Code Efficiently in 2024",
-    "youtube_id": "KFbl4mgC9zk"
-  },
-  {
-    "date": "2026-11-17",
-    "topic": "System Design Full Course For Beginners",
-    "title": "Why 70% of Junior Devs Fail System Design Interviews",
-    "youtube_id": "wNmZkygTqKM"
-  },
-  {
-    "date": "2026-11-17",
-    "topic": "Web Development Roadmap 2026",
-    "title": "Web Development Roadmap 2026: The Complete Path to Getting Hired",
-    "youtube_id": "JKWq7AdRBHE"
-  },
-  {
-    "date": "2026-11-17",
-    "topic": "Computer Networks GATE Smashers Full Course",
-    "title": "Computer Networks GATE Smashers: The OSI Model Explained",
-    "youtube_id": "tuU74h78nzk"
-  },
-  {
     "date": "2026-11-18",
     "topic": "Data Structures & Algorithms: Lesson 4: Arrays - Searching and Sorting",
     "title": "How to Find Anything Instantly: The Searching & Sorting Trick",
@@ -742,5 +718,11 @@
     "topic": "Python: Numbers and math operators: Operator precedence",
     "title": "Binary Search Algorithm in Python | Why It's Faster Than Linear Search",
     "youtube_id": "-b0Fgki4D3Q"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Python: Strings and string methods: Introduction and indexing",
+    "title": "How Python Strings Actually Work: Indexing vs Methods",
+    "youtube_id": "upFxUjKs8oc"
   }
 ]
