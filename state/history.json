@@ -724,5 +724,11 @@
     "topic": "Python: Conditions: if, elif, else: Basics",
     "title": "Python if elif else Statement: The Hidden Logic Most Miss",
     "youtube_id": "8189V40c-6g"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Python: Conditions: Nested if statements and logic",
+    "title": "Nested If Statements in Python: The Library Logic Problem",
+    "youtube_id": "UtN4IJKlJUQ"
   }
 ]
