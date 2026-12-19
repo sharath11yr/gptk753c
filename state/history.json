@@ -730,5 +730,11 @@
     "topic": "Python: Conditions: Nested if statements and logic",
     "title": "Nested If Statements in Python: The Library Logic Problem",
     "youtube_id": "UtN4IJKlJUQ"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Python: Loops: for loops over sequences",
+    "title": "Nested Loops in Python: Why Big O Matters",
+    "youtube_id": "D_EqxsQMZqw"
   }
 ]
