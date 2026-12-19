@@ -1,0 +1,30 @@
+{
+  "title": "Nested Loops in Python: Why Big O Matters",
+  "cover_text": "PYTHON LOOPS",
+  "short_hook": "Master Big O to write faster code.",
+  "description": "Learn algorithm efficiency and growth rates in this essential tutorial. Master time and space complexity to optimize your Python programs. In this lesson: - What Big O Notation actually measures - Linear vs Logarithmic time complexity - Common complexities from O(1) to O(n!) - Nested loop analysis - Space complexity basics. This is lesson 14 of our complete Python course - watch the full playlist from the beginning. Ask your doubts about algorithms in the comments.\n\nAbout GetYr_CSE: complete computer science courses from beginner to advanced - Python, Java, Git, DBMS, OS, networks, ML and Gen AI - explained in depth with real examples. New lessons every day.\nSubscribe and turn on notifications so you never miss a video.\n\n#Python #programming #computerscience #LoopInsideLoopInPython #LoopsAndNestedLoopsInPython #PythonBigONotation #AlgorithmAnalysis #TimeComplexity #SpaceComplexity #PythonLoops #ComputerScienceFundamentals #ONVsOLogN #BinarySearch #NestedLoops #EfficientCoding",
+  "hashtags": [
+    "#Python",
+    "#programming",
+    "#computerscience"
+  ],
+  "tags": [
+    "loop inside loop in python",
+    "loops and nested loops in python",
+    "Python Big O Notation",
+    "Algorithm Analysis",
+    "Time Complexity",
+    "Space Complexity",
+    "Python Loops",
+    "Computer Science Fundamentals",
+    "O(n) vs O(log n)",
+    "Binary Search",
+    "Nested Loops",
+    "Efficient Coding",
+    "Python Course",
+    "Data Structures",
+    "Algorithmic Thinking",
+    "Programming Tutorial"
+  ],
+  "playlist": "Python Course - Beginner to Advanced"
+}

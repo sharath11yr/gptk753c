@@ -1,0 +1,300 @@
+log: frame= 6338 fps= 48 q=15.0 size=   35072kB time=00:03:31.09 bitrate=1361.1kbits/s speed=1.59x    
+log: frame= 6362 fps= 48 q=15.0 size=   35328kB time=00:03:31.83 bitrate=1366.2kbits/s speed=1.59x    
+log: frame= 6382 fps= 48 q=14.0 size=   35584kB time=00:03:32.50 bitrate=1371.8kbits/s speed=1.59x    
+log: frame= 6406 fps= 48 q=14.0 size=   35584kB time=00:03:33.41 bitrate=1365.9kbits/s speed=1.59x    
+log: frame= 6430 fps= 48 q=13.0 size=   35840kB time=00:03:34.10 bitrate=1371.3kbits/s speed=1.59x    
+log: frame= 6458 fps= 48 q=13.0 size=   35840kB time=00:03:35.03 bitrate=1365.4kbits/s speed=1.59x    
+log: frame= 6483 fps= 48 q=13.0 size=   35840kB time=00:03:35.86 bitrate=1360.1kbits/s speed=1.59x    
+log: frame= 6509 fps= 48 q=13.0 size=   36096kB time=00:03:36.73 bitrate=1364.3kbits/s speed=1.59x    
+log: frame= 6529 fps= 48 q=17.0 size=   36096kB time=00:03:37.40 bitrate=1360.2kbits/s speed=1.59x    
+log: frame= 6551 fps= 48 q=14.0 size=   36352kB time=00:03:38.13 bitrate=1365.2kbits/s speed=1.59x    
+log: frame= 6571 fps= 48 q=19.0 size=   36608kB time=00:03:38.80 bitrate=1370.6kbits/s speed=1.59x    
+log: frame= 6594 fps= 48 q=14.0 size=   36864kB time=00:03:39.56 bitrate=1375.4kbits/s speed=1.59x    
+log: frame= 6620 fps= 48 q=12.0 size=   37120kB time=00:03:40.43 bitrate=1379.5kbits/s speed=1.59x    
+log: frame= 6641 fps= 48 q=15.0 size=   37120kB time=00:03:41.30 bitrate=1374.0kbits/s speed=1.59x    
+log: frame= 6665 fps= 48 q=13.0 size=   37376kB time=00:03:41.93 bitrate=1379.6kbits/s speed=1.58x    
+log: frame= 6687 fps= 48 q=17.0 size=   37632kB time=00:03:42.70 bitrate=1384.3kbits/s speed=1.58x    
+log: frame= 6707 fps= 48 q=14.0 size=   37632kB time=00:03:43.33 bitrate=1380.4kbits/s speed=1.58x    
+log: frame= 6730 fps= 48 q=14.0 size=   37888kB time=00:03:44.10 bitrate=1385.0kbits/s speed=1.58x    
+log: frame= 6751 fps= 48 q=14.0 size=   38144kB time=00:03:44.80 bitrate=1390.0kbits/s speed=1.58x    
+log: frame= 6778 fps= 48 q=12.0 size=   38144kB time=00:03:45.70 bitrate=1384.5kbits/s speed=1.58x    
+log: frame= 6801 fps= 48 q=11.0 size=   38400kB time=00:03:46.46 bitrate=1389.0kbits/s speed=1.58x    
+log: frame= 6824 fps= 48 q=15.0 size=   38656kB time=00:03:47.34 bitrate=1392.9kbits/s speed=1.58x    
+log: frame= 6849 fps= 48 q=16.0 size=   38656kB time=00:03:48.06 bitrate=1388.5kbits/s speed=1.58x    
+log: frame= 6876 fps= 48 q=12.0 size=   38912kB time=00:03:48.96 bitrate=1392.2kbits/s speed=1.58x    
+log: frame= 6902 fps= 48 q=13.0 size=   38912kB time=00:03:49.83 bitrate=1387.0kbits/s speed=1.58x    
+log: frame= 6925 fps= 48 q=16.0 size=   39168kB time=00:03:50.60 bitrate=1391.4kbits/s speed=1.58x    
+log: frame= 6945 fps= 48 q=17.0 size=   39168kB time=00:03:51.26 bitrate=1387.4kbits/s speed=1.58x    
+log: frame= 6965 fps= 47 q=12.0 size=   39424kB time=00:03:51.99 bitrate=1392.1kbits/s speed=1.58x    
+log: frame= 6986 fps= 47 q=15.0 size=   39680kB time=00:03:52.63 bitrate=1397.3kbits/s speed=1.58x    
+log: frame= 7008 fps= 47 q=14.0 size=   39936kB time=00:03:53.38 bitrate=1401.8kbits/s speed=1.58x    
+log: frame= 7031 fps= 47 q=11.0 size=   39936kB time=00:03:54.13 bitrate=1397.3kbits/s speed=1.58x    
+log: frame= 7057 fps= 47 q=13.0 size=   40192kB time=00:03:55.00 bitrate=1401.1kbits/s speed=1.58x    
+log: frame= 7082 fps= 47 q=13.0 size=   40448kB time=00:03:55.83 bitrate=1405.0kbits/s speed=1.58x    
+log: frame= 7106 fps= 47 q=14.0 size=   40448kB time=00:03:56.63 bitrate=1400.3kbits/s speed=1.58x    
+log: frame= 7127 fps= 47 q=15.0 size=   40704kB time=00:03:57.33 bitrate=1405.0kbits/s speed=1.58x    
+log: frame= 7149 fps= 47 q=14.0 size=   40960kB time=00:03:58.06 bitrate=1409.5kbits/s speed=1.58x    
+log: frame= 7171 fps= 47 q=14.0 size=   40960kB time=00:03:58.80 bitrate=1405.1kbits/s speed=1.58x    
+log: frame= 7196 fps= 47 q=13.0 size=   41216kB time=00:03:59.63 bitrate=1409.0kbits/s speed=1.58x    
+log: frame= 7221 fps= 47 q=13.0 size=   41472kB time=00:04:00.46 bitrate=1412.8kbits/s speed=1.58x    
+log: frame= 7248 fps= 47 q=13.0 size=   41472kB time=00:04:01.36 bitrate=1407.6kbits/s speed=1.58x    
+log: frame= 7275 fps= 47 q=12.0 size=   41472kB time=00:04:02.26 bitrate=1402.3kbits/s speed=1.58x    
+log: frame= 7303 fps= 47 q=12.0 size=   41472kB time=00:04:03.20 bitrate=1397.0kbits/s speed=1.58x    
+log: frame= 7328 fps= 47 q=15.0 size=   41728kB time=00:04:04.06 bitrate=1400.6kbits/s speed=1.58x    
+log: frame= 7352 fps= 47 q=14.0 size=   41984kB time=00:04:04.99 bitrate=1403.8kbits/s speed=1.58x    
+log: frame= 7371 fps= 47 q=16.0 size=   42240kB time=00:04:05.46 bitrate=1409.7kbits/s speed=1.58x    
+log: frame= 7390 fps= 47 q=13.0 size=   42240kB time=00:04:06.10 bitrate=1406.1kbits/s speed=1.58x    
+log: frame= 7411 fps= 47 q=15.0 size=   42496kB time=00:04:06.85 bitrate=1410.3kbits/s speed=1.58x    
+log: frame= 7433 fps= 47 q=13.0 size=   42752kB time=00:04:07.53 bitrate=1414.9kbits/s speed=1.58x    
+log: frame= 7457 fps= 47 q=10.0 size=   43008kB time=00:04:08.33 bitrate=1418.7kbits/s speed=1.58x    
+log: frame= 7485 fps= 47 q=11.0 size=   43008kB time=00:04:09.26 bitrate=1413.4kbits/s speed=1.58x    
+log: frame= 7515 fps= 47 q=11.0 size=   43008kB time=00:04:10.26 bitrate=1407.8kbits/s speed=1.58x    
+log: frame= 7541 fps= 47 q=11.0 size=   43264kB time=00:04:11.13 bitrate=1411.3kbits/s speed=1.58x    
+log: frame= 7569 fps= 47 q=11.0 size=   43264kB time=00:04:12.06 bitrate=1406.1kbits/s speed=1.58x    
+log: frame= 7596 fps= 47 q=11.0 size=   43264kB time=00:04:12.96 bitrate=1401.1kbits/s speed=1.58x    
+log: frame= 7625 fps= 47 q=10.0 size=   43264kB time=00:04:13.93 bitrate=1395.7kbits/s speed=1.58x    
+log: frame= 7652 fps= 48 q=11.0 size=   43520kB time=00:04:14.83 bitrate=1399.0kbits/s speed=1.58x    
+log: frame= 7681 fps= 48 q=10.0 size=   43520kB time=00:04:15.80 bitrate=1393.7kbits/s speed=1.58x    
+log: frame= 7706 fps= 48 q=8.0 size=   43520kB time=00:04:16.63 bitrate=1389.2kbits/s speed=1.58x    
+log: frame= 7724 fps= 48 q=17.0 size=   44032kB time=00:04:17.23 bitrate=1402.3kbits/s speed=1.58x    
+log: frame= 7745 fps= 47 q=16.0 size=   44032kB time=00:04:17.99 bitrate=1398.1kbits/s speed=1.58x    
+log: frame= 7765 fps= 47 q=12.0 size=   44288kB time=00:04:18.60 bitrate=1403.0kbits/s speed=1.58x    
+log: frame= 7790 fps= 47 q=12.0 size=   44544kB time=00:04:19.43 bitrate=1406.5kbits/s speed=1.58x    
+log: frame= 7814 fps= 47 q=13.0 size=   44544kB time=00:04:20.31 bitrate=1401.8kbits/s speed=1.58x    
+log: frame= 7839 fps= 47 q=13.0 size=   44800kB time=00:04:21.06 bitrate=1405.8kbits/s speed=1.58x    
+log: frame= 7859 fps= 47 q=14.0 size=   45056kB time=00:04:21.73 bitrate=1410.2kbits/s speed=1.58x    
+log: frame= 7879 fps= 47 q=11.0 size=   45056kB time=00:04:22.40 bitrate=1406.6kbits/s speed=1.58x    
+log: frame= 7904 fps= 47 q=13.0 size=   45312kB time=00:04:23.23 bitrate=1410.1kbits/s speed=1.58x    
+log: frame= 7925 fps= 47 q=14.0 size=   45568kB time=00:04:24.03 bitrate=1413.8kbits/s speed=1.58x    
+log: frame= 7949 fps= 47 q=13.0 size=   45568kB time=00:04:24.73 bitrate=1410.1kbits/s speed=1.58x    
+log: frame= 7973 fps= 47 q=15.0 size=   45824kB time=00:04:25.53 bitrate=1413.7kbits/s speed=1.58x    
+log: frame= 7996 fps= 47 q=14.0 size=   46080kB time=00:04:26.35 bitrate=1417.2kbits/s speed=1.58x    
+log: frame= 8019 fps= 47 q=14.0 size=   46336kB time=00:04:27.06 bitrate=1421.3kbits/s speed=1.58x    
+log: frame= 8041 fps= 47 q=15.0 size=   46336kB time=00:04:27.80 bitrate=1417.4kbits/s speed=1.58x    
+log: frame= 8064 fps= 47 q=14.0 size=   46592kB time=00:04:28.67 bitrate=1420.6kbits/s speed=1.58x    
+log: frame= 8085 fps= 47 q=14.0 size=   46848kB time=00:04:29.26 bitrate=1425.3kbits/s speed=1.58x    
+log: frame= 8109 fps= 47 q=13.0 size=   46848kB time=00:04:30.07 bitrate=1421.0kbits/s speed=1.58x    
+log: frame= 8131 fps= 47 q=12.0 size=   47104kB time=00:04:30.80 bitrate=1424.9kbits/s speed=1.58x    
+log: frame= 8156 fps= 47 q=11.0 size=   47360kB time=00:04:31.63 bitrate=1428.3kbits/s speed=1.58x    
+log: frame= 8180 fps= 47 q=12.0 size=   47360kB time=00:04:32.43 bitrate=1424.1kbits/s speed=1.58x    
+log: frame= 8207 fps= 47 q=9.0 size=   47360kB time=00:04:33.33 bitrate=1419.4kbits/s speed=1.58x    
+log: frame= 8229 fps= 47 q=14.0 size=   47616kB time=00:04:34.06 bitrate=1423.3kbits/s speed=1.58x    
+log: frame= 8253 fps= 47 q=13.0 size=   47872kB time=00:04:34.86 bitrate=1426.8kbits/s speed=1.58x    
+log: frame= 8278 fps= 47 q=13.0 size=   48128kB time=00:04:35.70 bitrate=1430.1kbits/s speed=1.58x    
+log: frame= 8301 fps= 47 q=12.0 size=   48384kB time=00:04:36.57 bitrate=1433.1kbits/s speed=1.58x    
+log: frame= 8325 fps= 47 q=13.0 size=   48384kB time=00:04:37.26 bitrate=1429.5kbits/s speed=1.58x    
+log: frame= 8349 fps= 47 q=12.0 size=   48640kB time=00:04:38.06 bitrate=1433.0kbits/s speed=1.58x    
+log: frame= 8375 fps= 47 q=13.0 size=   48640kB time=00:04:38.93 bitrate=1428.5kbits/s speed=1.58x    
+log: frame= 8397 fps= 47 q=13.0 size=   48640kB time=00:04:39.66 bitrate=1424.8kbits/s speed=1.58x    
+log: frame= 8421 fps= 47 q=12.0 size=   48896kB time=00:04:40.46 bitrate=1428.2kbits/s speed=1.58x    
+log: frame= 8446 fps= 47 q=13.0 size=   49152kB time=00:04:41.30 bitrate=1431.4kbits/s speed=1.58x    
+log: frame= 8468 fps= 47 q=16.0 size=   49408kB time=00:04:42.14 bitrate=1434.5kbits/s speed=1.58x    
+log: frame= 8492 fps= 47 q=15.0 size=   49664kB time=00:04:42.83 bitrate=1438.5kbits/s speed=1.57x    
+log: frame= 8515 fps= 47 q=12.0 size=   49664kB time=00:04:43.60 bitrate=1434.6kbits/s speed=1.57x    
+log: frame= 8539 fps= 47 q=11.0 size=   49920kB time=00:04:44.46 bitrate=1437.6kbits/s speed=1.57x    
+log: frame= 8561 fps= 47 q=14.0 size=   50176kB time=00:04:45.13 bitrate=1441.6kbits/s speed=1.57x    
+log: frame= 8584 fps= 47 q=13.0 size=   50176kB time=00:04:45.90 bitrate=1437.7kbits/s speed=1.57x    
+log: frame= 8608 fps= 47 q=14.0 size=   50432kB time=00:04:46.78 bitrate=1440.6kbits/s speed=1.57x    
+log: frame= 8630 fps= 47 q=14.0 size=   50688kB time=00:04:47.43 bitrate=1444.6kbits/s speed=1.57x    
+log: frame= 8652 fps= 47 q=12.0 size=   50688kB time=00:04:48.18 bitrate=1440.9kbits/s speed=1.57x    
+log: frame= 8674 fps= 47 q=11.0 size=   50944kB time=00:04:48.90 bitrate=1444.6kbits/s speed=1.57x    
+log: frame= 8699 fps= 47 q=15.0 size=   50944kB time=00:04:49.73 bitrate=1440.4kbits/s speed=1.57x    
+log: frame= 8719 fps= 47 q=13.0 size=   51456kB time=00:04:50.50 bitrate=1451.0kbits/s speed=1.57x    
+log: frame= 8743 fps= 47 q=13.0 size=   51456kB time=00:04:51.20 bitrate=1447.6kbits/s speed=1.57x    
+log: frame= 8767 fps= 47 q=14.0 size=   51712kB time=00:04:52.00 bitrate=1450.8kbits/s speed=1.57x    
+log: frame= 8791 fps= 47 q=12.0 size=   51968kB time=00:04:52.82 bitrate=1453.8kbits/s speed=1.57x    
+log: frame= 8814 fps= 47 q=11.0 size=   51968kB time=00:04:53.56 bitrate=1450.2kbits/s speed=1.57x    
+log: frame= 8839 fps= 47 q=13.0 size=   51968kB time=00:04:54.40 bitrate=1446.1kbits/s speed=1.57x    
+log: frame= 8864 fps= 47 q=13.0 size=   52224kB time=00:04:55.23 bitrate=1449.1kbits/s speed=1.57x    
+log: frame= 8889 fps= 47 q=13.0 size=   52224kB time=00:04:56.07 bitrate=1445.0kbits/s speed=1.57x    
+log: frame= 8912 fps= 47 q=14.0 size=   52480kB time=00:04:56.83 bitrate=1448.3kbits/s speed=1.57x    
+log: frame= 8935 fps= 47 q=15.0 size=   52480kB time=00:04:57.60 bitrate=1444.6kbits/s speed=1.57x    
+log: frame= 8958 fps= 47 q=16.0 size=   52992kB time=00:04:58.39 bitrate=1454.8kbits/s speed=1.57x    
+log: frame= 8980 fps= 47 q=14.0 size=   52992kB time=00:04:59.10 bitrate=1451.4kbits/s speed=1.57x    
+log: frame= 9003 fps= 47 q=10.0 size=   53504kB time=00:04:59.86 bitrate=1461.7kbits/s speed=1.57x    
+log: frame= 9022 fps= 47 q=9.0 size=   53504kB time=00:05:00.50 bitrate=1458.6kbits/s speed=1.57x    
+log: frame= 9041 fps= 47 q=11.0 size=   54016kB time=00:05:01.18 bitrate=1469.2kbits/s speed=1.57x    
+log: frame= 9060 fps= 47 q=8.0 size=   54016kB time=00:05:01.76 bitrate=1466.4kbits/s speed=1.57x    
+log: frame= 9079 fps= 47 q=7.0 size=   54016kB time=00:05:02.40 bitrate=1463.3kbits/s speed=1.57x    
+log: frame= 9098 fps= 47 q=10.0 size=   54272kB time=00:05:03.04 bitrate=1467.1kbits/s speed=1.57x    
+log: frame= 9117 fps= 47 q=9.0 size=   54272kB time=00:05:03.66 bitrate=1464.1kbits/s speed=1.57x    
+log: frame= 9135 fps= 47 q=8.0 size=   54528kB time=00:05:04.43 bitrate=1467.3kbits/s speed=1.56x    
+log: frame= 9153 fps= 47 q=9.0 size=   54528kB time=00:05:04.90 bitrate=1465.0kbits/s speed=1.56x    
+log: frame= 9172 fps= 47 q=8.0 size=   54528kB time=00:05:05.50 bitrate=1462.2kbits/s speed=1.56x    
+log: frame= 9189 fps= 47 q=14.0 size=   54784kB time=00:05:06.06 bitrate=1466.3kbits/s speed=1.56x    
+log: frame= 9209 fps= 47 q=9.0 size=   55040kB time=00:05:06.75 bitrate=1469.8kbits/s speed=1.56x    
+log: frame= 9228 fps= 47 q=8.0 size=   55040kB time=00:05:07.36 bitrate=1466.9kbits/s speed=1.56x    
+log: frame= 9245 fps= 47 q=16.0 size=   55552kB time=00:05:07.93 bitrate=1477.9kbits/s speed=1.56x    
+log: frame= 9275 fps= 47 q=15.0 size=   55808kB time=00:05:09.08 bitrate=1479.2kbits/s speed=1.56x    
+log: frame= 9303 fps= 47 q=15.0 size=   55808kB time=00:05:10.00 bitrate=1474.7kbits/s speed=1.56x    
+log: frame= 9333 fps= 47 q=12.0 size=   55808kB time=00:05:10.93 bitrate=1470.3kbits/s speed=1.56x    
+log: frame= 9361 fps= 47 q=12.0 size=   55808kB time=00:05:11.86 bitrate=1465.9kbits/s speed=1.56x    
+log: frame= 9390 fps= 47 q=13.0 size=   55808kB time=00:05:12.79 bitrate=1461.6kbits/s speed=1.56x    
+log: frame= 9418 fps= 47 q=13.0 size=   56064kB time=00:05:13.72 bitrate=1463.9kbits/s speed=1.56x    
+log: frame= 9443 fps= 47 q=14.0 size=   56064kB time=00:05:14.65 bitrate=1459.6kbits/s speed=1.56x    
+log: frame= 9463 fps= 47 q=14.0 size=   56320kB time=00:05:15.20 bitrate=1463.7kbits/s speed=1.56x    
+log: frame= 9485 fps= 47 q=14.0 size=   56576kB time=00:05:16.04 bitrate=1466.5kbits/s speed=1.56x    
+log: frame= 9507 fps= 47 q=14.0 size=   56832kB time=00:05:16.66 bitrate=1470.2kbits/s speed=1.56x    
+log: frame= 9527 fps= 47 q=12.0 size=   57088kB time=00:05:17.44 bitrate=1473.2kbits/s speed=1.56x    
+log: frame= 9548 fps= 47 q=12.0 size=   57088kB time=00:05:18.03 bitrate=1470.5kbits/s speed=1.56x    
+log: frame= 9570 fps= 47 q=15.0 size=   57344kB time=00:05:18.83 bitrate=1473.4kbits/s speed=1.56x    
+log: frame= 9593 fps= 47 q=12.0 size=   57600kB time=00:05:19.53 bitrate=1476.7kbits/s speed=1.56x    
+log: frame= 9616 fps= 47 q=12.0 size=   57600kB time=00:05:20.30 bitrate=1473.2kbits/s speed=1.56x    
+log: frame= 9637 fps= 47 q=16.0 size=   57856kB time=00:05:21.00 bitrate=1476.5kbits/s speed=1.56x    
+log: frame= 9660 fps= 47 q=13.0 size=   58112kB time=00:05:21.76 bitrate=1479.5kbits/s speed=1.56x    
+log: frame= 9681 fps= 47 q=16.0 size=   58368kB time=00:05:22.54 bitrate=1482.4kbits/s speed=1.56x    
+log: frame= 9705 fps= 47 q=10.0 size=   58624kB time=00:05:23.26 bitrate=1485.6kbits/s speed=1.56x    
+log: frame= 9727 fps= 47 q=16.0 size=   58880kB time=00:05:24.00 bitrate=1488.7kbits/s speed=1.56x    
+log: frame= 9746 fps= 47 q=16.0 size=   58880kB time=00:05:24.63 bitrate=1485.8kbits/s speed=1.56x    
+log: frame= 9768 fps= 47 q=16.0 size=   59136kB time=00:05:25.36 bitrate=1488.9kbits/s speed=1.56x    
+log: frame= 9787 fps= 47 q=15.0 size=   59392kB time=00:05:26.00 bitrate=1492.5kbits/s speed=1.56x    
+log: frame= 9811 fps= 47 q=12.0 size=   59648kB time=00:05:26.80 bitrate=1495.2kbits/s speed=1.56x    
+log: frame= 9837 fps= 47 q=12.0 size=   59648kB time=00:05:27.66 bitrate=1491.3kbits/s speed=1.56x    
+log: frame= 9869 fps= 47 q=11.0 size=   59648kB time=00:05:28.73 bitrate=1486.4kbits/s speed=1.56x    
+log: frame= 9898 fps= 47 q=12.0 size=   59648kB time=00:05:29.70 bitrate=1482.1kbits/s speed=1.56x    
+log: frame= 9927 fps= 47 q=13.0 size=   59904kB time=00:05:30.66 bitrate=1484.1kbits/s speed=1.56x    
+log: frame= 9956 fps= 47 q=13.0 size=   59904kB time=00:05:31.63 bitrate=1479.7kbits/s speed=1.56x    
+log: frame= 9984 fps= 47 q=13.0 size=   59904kB time=00:05:32.56 bitrate=1475.6kbits/s speed=1.56x    
+log: frame=10014 fps= 47 q=12.0 size=   59904kB time=00:05:33.69 bitrate=1470.6kbits/s speed=1.56x    
+log: frame=10040 fps= 47 q=17.0 size=   59904kB time=00:05:34.43 bitrate=1467.4kbits/s speed=1.56x    
+log: frame=10059 fps= 47 q=15.0 size=   60160kB time=00:05:35.08 bitrate=1470.8kbits/s speed=1.56x    
+log: frame=10079 fps= 47 q=15.0 size=   60416kB time=00:05:35.73 bitrate=1474.2kbits/s speed=1.56x    
+log: frame=10101 fps= 47 q=12.0 size=   60672kB time=00:05:36.48 bitrate=1477.1kbits/s speed=1.56x    
+log: frame=10124 fps= 47 q=13.0 size=   60672kB time=00:05:37.23 bitrate=1473.8kbits/s speed=1.56x    
+log: frame=10147 fps= 47 q=14.0 size=   60928kB time=00:05:38.00 bitrate=1476.7kbits/s speed=1.56x    
+log: frame=10172 fps= 47 q=13.0 size=   60928kB time=00:05:38.83 bitrate=1473.1kbits/s speed=1.56x    
+log: frame=10198 fps= 47 q=13.0 size=   61184kB time=00:05:39.73 bitrate=1475.3kbits/s speed=1.56x    
+log: frame=10221 fps= 47 q=13.0 size=   61184kB time=00:05:40.46 bitrate=1472.2kbits/s speed=1.56x    
+log: frame=10245 fps= 47 q=13.0 size=   61440kB time=00:05:41.26 bitrate=1474.8kbits/s speed=1.56x    
+log: frame=10269 fps= 47 q=10.0 size=   61696kB time=00:05:42.06 bitrate=1477.5kbits/s speed=1.56x    
+log: frame=10291 fps= 47 q=18.0 size=   61696kB time=00:05:42.80 bitrate=1474.4kbits/s speed=1.56x    
+log: frame=10314 fps= 47 q=14.0 size=   61952kB time=00:05:43.56 bitrate=1477.2kbits/s speed=1.56x    
+log: frame=10339 fps= 47 q=13.0 size=   62208kB time=00:05:44.40 bitrate=1479.7kbits/s speed=1.56x    
+log: frame=10366 fps= 47 q=13.0 size=   62208kB time=00:05:45.30 bitrate=1475.8kbits/s speed=1.56x    
+log: frame=10387 fps= 47 q=14.0 size=   62464kB time=00:05:46.00 bitrate=1478.9kbits/s speed=1.56x    
+log: frame=10411 fps= 47 q=15.0 size=   62464kB time=00:05:46.80 bitrate=1475.5kbits/s speed=1.56x    
+log: frame=10434 fps= 47 q=14.0 size=   62720kB time=00:05:47.62 bitrate=1478.0kbits/s speed=1.56x    
+log: frame=10457 fps= 47 q=12.0 size=   62976kB time=00:05:48.33 bitrate=1481.1kbits/s speed=1.56x    
+log: frame=10479 fps= 47 q=14.0 size=   62976kB time=00:05:49.06 bitrate=1477.9kbits/s speed=1.56x    
+log: frame=10504 fps= 47 q=14.0 size=   63232kB time=00:05:49.94 bitrate=1480.2kbits/s speed=1.56x    
+log: frame=10530 fps= 47 q=13.0 size=   63488kB time=00:05:50.87 bitrate=1482.3kbits/s speed=1.56x    
+log: frame=10555 fps= 47 q=13.0 size=   63488kB time=00:05:51.60 bitrate=1479.2kbits/s speed=1.56x    
+log: frame=10577 fps= 47 q=14.0 size=   63744kB time=00:05:52.33 bitrate=1482.1kbits/s speed=1.56x    
+log: frame=10599 fps= 47 q=14.0 size=   64000kB time=00:05:53.19 bitrate=1484.4kbits/s speed=1.56x    
+log: frame=10623 fps= 47 q=13.0 size=   64000kB time=00:05:53.86 bitrate=1481.6kbits/s speed=1.56x    
+log: frame=10647 fps= 47 q=12.0 size=   64256kB time=00:05:54.66 bitrate=1484.2kbits/s speed=1.56x    
+log: frame=10675 fps= 47 q=12.0 size=   64256kB time=00:05:55.60 bitrate=1480.3kbits/s speed=1.56x    
+log: frame=10698 fps= 47 q=11.0 size=   64512kB time=00:05:56.44 bitrate=1482.6kbits/s speed=1.56x    
+log: frame=10723 fps= 47 q=14.0 size=   64512kB time=00:05:57.20 bitrate=1479.5kbits/s speed=1.56x    
+log: frame=10748 fps= 47 q=13.0 size=   64768kB time=00:05:58.03 bitrate=1481.9kbits/s speed=1.56x    
+log: frame=10776 fps= 47 q=13.0 size=   64768kB time=00:05:58.96 bitrate=1478.1kbits/s speed=1.56x    
+log: frame=10802 fps= 47 q=13.0 size=   65024kB time=00:05:59.83 bitrate=1480.3kbits/s speed=1.56x    
+log: frame=10829 fps= 47 q=11.0 size=   65280kB time=00:06:00.73 bitrate=1482.5kbits/s speed=1.56x    
+log: frame=10854 fps= 47 q=13.0 size=   65280kB time=00:06:01.56 bitrate=1479.0kbits/s speed=1.56x    
+log: frame=10879 fps= 47 q=13.0 size=   65536kB time=00:06:02.48 bitrate=1481.1kbits/s speed=1.56x    
+log: frame=10904 fps= 47 q=13.0 size=   65536kB time=00:06:03.23 bitrate=1478.0kbits/s speed=1.56x    
+log: frame=10931 fps= 47 q=13.0 size=   65536kB time=00:06:04.13 bitrate=1474.4kbits/s speed=1.56x    
+log: frame=10957 fps= 47 q=12.0 size=   65536kB time=00:06:05.00 bitrate=1470.9kbits/s speed=1.56x    
+log: frame=10980 fps= 47 q=13.0 size=   65792kB time=00:06:05.76 bitrate=1473.5kbits/s speed=1.56x    
+log: frame=11004 fps= 47 q=13.0 size=   66048kB time=00:06:06.66 bitrate=1475.6kbits/s speed=1.56x    
+log: frame=11028 fps= 47 q=12.0 size=   66048kB time=00:06:07.36 bitrate=1472.8kbits/s speed=1.56x    
+log: frame=11052 fps= 47 q=14.0 size=   66304kB time=00:06:08.16 bitrate=1475.3kbits/s speed=1.56x    
+log: frame=11077 fps= 47 q=13.0 size=   66560kB time=00:06:09.00 bitrate=1477.7kbits/s speed=1.56x    
+log: frame=11104 fps= 47 q=12.0 size=   66560kB time=00:06:09.91 bitrate=1474.0kbits/s speed=1.56x    
+log: frame=11129 fps= 47 q=13.0 size=   66816kB time=00:06:10.84 bitrate=1476.0kbits/s speed=1.56x    
+log: frame=11157 fps= 47 q=12.0 size=   66816kB time=00:06:11.77 bitrate=1472.3kbits/s speed=1.57x    
+log: frame=11182 fps= 47 q=12.0 size=   66816kB time=00:06:12.50 bitrate=1469.4kbits/s speed=1.56x    
+log: frame=11205 fps= 47 q=14.0 size=   67072kB time=00:06:13.26 bitrate=1472.0kbits/s speed=1.56x    
+log: frame=11228 fps= 47 q=12.0 size=   67328kB time=00:06:14.09 bitrate=1474.4kbits/s speed=1.56x    
+log: frame=11254 fps= 47 q=12.0 size=   67328kB time=00:06:15.02 bitrate=1470.7kbits/s speed=1.57x    
+log: frame=11274 fps= 47 q=16.0 size=   67328kB time=00:06:15.56 bitrate=1468.6kbits/s speed=1.56x    
+log: frame=11294 fps= 47 q=14.0 size=   67584kB time=00:06:16.23 bitrate=1471.6kbits/s speed=1.56x    
+log: frame=11320 fps= 47 q=13.0 size=   67840kB time=00:06:17.10 bitrate=1473.7kbits/s speed=1.56x    
+log: frame=11344 fps= 47 q=13.0 size=   68096kB time=00:06:17.90 bitrate=1476.2kbits/s speed=1.56x    
+log: frame=11368 fps= 47 q=14.0 size=   68096kB time=00:06:18.74 bitrate=1472.9kbits/s speed=1.56x    
+log: frame=11392 fps= 47 q=11.0 size=   68352kB time=00:06:19.50 bitrate=1475.5kbits/s speed=1.56x    
+log: frame=11422 fps= 47 q=12.0 size=   68352kB time=00:06:20.59 bitrate=1471.2kbits/s speed=1.57x    
+log: frame=11446 fps= 47 q=13.0 size=   68352kB time=00:06:21.30 bitrate=1468.5kbits/s speed=1.56x    
+log: frame=11471 fps= 47 q=12.0 size=   68352kB time=00:06:22.13 bitrate=1465.3kbits/s speed=1.57x    
+log: frame=11494 fps= 47 q=13.0 size=   68608kB time=00:06:22.92 bitrate=1467.8kbits/s speed=1.56x    
+log: frame=11518 fps= 47 q=12.0 size=   68608kB time=00:06:23.70 bitrate=1464.8kbits/s speed=1.56x    
+log: frame=11542 fps= 47 q=13.0 size=   68608kB time=00:06:24.50 bitrate=1461.7kbits/s speed=1.56x    
+log: frame=11566 fps= 47 q=12.0 size=   68608kB time=00:06:25.30 bitrate=1458.7kbits/s speed=1.56x    
+log: frame=11590 fps= 47 q=14.0 size=   68608kB time=00:06:26.17 bitrate=1455.4kbits/s speed=1.57x    
+log: frame=11613 fps= 47 q=15.0 size=   68864kB time=00:06:26.86 bitrate=1458.2kbits/s speed=1.56x    
+log: frame=11645 fps= 47 q=13.0 size=   68864kB time=00:06:28.02 bitrate=1453.8kbits/s speed=1.57x    
+log: frame=11673 fps= 47 q=12.0 size=   68864kB time=00:06:28.95 bitrate=1450.4kbits/s speed=1.57x    
+log: frame=11699 fps= 47 q=13.0 size=   69120kB time=00:06:29.88 bitrate=1452.3kbits/s speed=1.57x    
+log: frame=11725 fps= 47 q=12.0 size=   69120kB time=00:06:30.60 bitrate=1449.6kbits/s speed=1.57x    
+log: frame=11753 fps= 47 q=12.0 size=   69120kB time=00:06:31.53 bitrate=1446.2kbits/s speed=1.57x    
+log: frame=11781 fps= 47 q=12.0 size=   69120kB time=00:06:32.46 bitrate=1442.8kbits/s speed=1.57x    
+log: frame=11808 fps= 47 q=11.0 size=   69120kB time=00:06:33.36 bitrate=1439.4kbits/s speed=1.57x    
+log: frame=11835 fps= 47 q=12.0 size=   69120kB time=00:06:34.26 bitrate=1436.2kbits/s speed=1.57x    
+log: frame=11864 fps= 47 q=13.0 size=   69376kB time=00:06:35.23 bitrate=1438.0kbits/s speed=1.57x    
+log: frame=11896 fps= 47 q=13.0 size=   69376kB time=00:06:36.38 bitrate=1433.8kbits/s speed=1.57x    
+log: frame=11926 fps= 47 q=14.0 size=   69376kB time=00:06:37.31 bitrate=1430.4kbits/s speed=1.57x    
+log: frame=11957 fps= 47 q=14.0 size=   69376kB time=00:06:38.33 bitrate=1426.8kbits/s speed=1.57x    
+log: frame=11988 fps= 47 q=13.0 size=   69376kB time=00:06:39.36 bitrate=1423.1kbits/s speed=1.57x    
+log: frame=12017 fps= 47 q=14.0 size=   69376kB time=00:06:40.33 bitrate=1419.6kbits/s speed=1.57x    
+log: frame=12045 fps= 47 q=16.0 size=   69376kB time=00:06:41.26 bitrate=1416.3kbits/s speed=1.57x    
+log: frame=12066 fps= 47 q=15.0 size=   69888kB time=00:06:41.96 bitrate=1424.3kbits/s speed=1.57x    
+log: frame=12088 fps= 47 q=12.0 size=   69888kB time=00:06:42.70 bitrate=1421.7kbits/s speed=1.57x    
+log: frame=12109 fps= 47 q=16.0 size=   70144kB time=00:06:43.40 bitrate=1424.4kbits/s speed=1.57x    
+log: frame=12130 fps= 47 q=14.0 size=   70400kB time=00:06:44.10 bitrate=1427.2kbits/s speed=1.57x    
+log: frame=12153 fps= 47 q=14.0 size=   70400kB time=00:06:44.86 bitrate=1424.5kbits/s speed=1.57x    
+log: frame=12175 fps= 47 q=14.0 size=   70656kB time=00:06:45.67 bitrate=1426.8kbits/s speed=1.57x    
+log: frame=12192 fps= 47 q=17.0 size=   70912kB time=00:06:46.16 bitrate=1430.2kbits/s speed=1.57x    
+log: frame=12210 fps= 47 q=16.0 size=   71168kB time=00:06:46.76 bitrate=1433.3kbits/s speed=1.57x    
+log: frame=12230 fps= 47 q=16.0 size=   71424kB time=00:06:47.53 bitrate=1435.7kbits/s speed=1.57x    
+log: frame=12251 fps= 47 q=13.0 size=   71680kB time=00:06:48.13 bitrate=1438.8kbits/s speed=1.57x    
+log: frame=12272 fps= 47 q=13.0 size=   71936kB time=00:06:48.92 bitrate=1441.1kbits/s speed=1.57x    
+log: frame=12292 fps= 47 q=15.0 size=   71936kB time=00:06:49.50 bitrate=1439.1kbits/s speed=1.57x    
+log: frame=12313 fps= 47 q=14.0 size=   72448kB time=00:06:50.31 bitrate=1446.4kbits/s speed=1.57x    
+log: frame=12336 fps= 47 q=12.0 size=   72448kB time=00:06:50.96 bitrate=1444.1kbits/s speed=1.57x    
+log: frame=12358 fps= 47 q=13.0 size=   72704kB time=00:06:51.71 bitrate=1446.6kbits/s speed=1.57x    
+log: frame=12382 fps= 47 q=17.0 size=   72960kB time=00:06:52.64 bitrate=1448.4kbits/s speed=1.57x    
+log: frame=12413 fps= 47 q=13.0 size=   72960kB time=00:06:53.57 bitrate=1445.2kbits/s speed=1.57x    
+log: frame=12442 fps= 47 q=13.0 size=   72960kB time=00:06:54.50 bitrate=1442.0kbits/s speed=1.57x    
+log: frame=12471 fps= 47 q=10.0 size=   72960kB time=00:06:55.46 bitrate=1438.6kbits/s speed=1.57x    
+log: frame=12497 fps= 47 q=13.0 size=   72960kB time=00:06:56.35 bitrate=1435.5kbits/s speed=1.57x    
+log: frame=12520 fps= 47 q=10.0 size=   73216kB time=00:06:57.10 bitrate=1438.0kbits/s speed=1.57x    
+log: frame=12545 fps= 47 q=11.0 size=   73216kB time=00:06:57.93 bitrate=1435.1kbits/s speed=1.57x    
+log: frame=12569 fps= 47 q=9.0 size=   73472kB time=00:06:58.73 bitrate=1437.4kbits/s speed=1.57x    
+log: frame=12594 fps= 47 q=10.0 size=   73472kB time=00:06:59.60 bitrate=1434.4kbits/s speed=1.57x    
+log: frame=12617 fps= 47 q=10.0 size=   73472kB time=00:07:00.33 bitrate=1431.9kbits/s speed=1.57x    
+log: frame=12642 fps= 47 q=10.0 size=   73728kB time=00:07:01.16 bitrate=1434.1kbits/s speed=1.57x    
+log: frame=12665 fps= 47 q=9.0 size=   73728kB time=00:07:01.93 bitrate=1431.5kbits/s speed=1.57x    
+log: frame=12690 fps= 47 q=10.0 size=   73728kB time=00:07:02.85 bitrate=1428.3kbits/s speed=1.57x    
+log: frame=12713 fps= 47 q=10.0 size=   73728kB time=00:07:03.53 bitrate=1426.1kbits/s speed=1.57x    
+log: frame=12736 fps= 47 q=14.0 size=   73984kB time=00:07:04.30 bitrate=1428.4kbits/s speed=1.57x    
+log: frame=12757 fps= 47 q=12.0 size=   74240kB time=00:07:05.00 bitrate=1431.0kbits/s speed=1.57x    
+log: frame=12776 fps= 47 q=12.0 size=   74496kB time=00:07:05.64 bitrate=1433.8kbits/s speed=1.57x    
+log: frame=12796 fps= 47 q=13.0 size=   74752kB time=00:07:06.30 bitrate=1436.5kbits/s speed=1.57x    
+log: frame=12816 fps= 47 q=12.0 size=   75008kB time=00:07:07.03 bitrate=1438.9kbits/s speed=1.57x    
+log: frame=12837 fps= 47 q=14.0 size=   75264kB time=00:07:07.66 bitrate=1441.7kbits/s speed=1.57x    
+log: frame=12857 fps= 47 q=13.0 size=   75520kB time=00:07:08.43 bitrate=1444.0kbits/s speed=1.57x    
+log: frame=12877 fps= 47 q=13.0 size=   75776kB time=00:07:09.00 bitrate=1447.0kbits/s speed=1.57x    
+log: frame=12899 fps= 47 q=15.0 size=   76032kB time=00:07:09.82 bitrate=1449.1kbits/s speed=1.57x    
+log: frame=12921 fps= 47 q=14.0 size=   76032kB time=00:07:10.46 bitrate=1446.9kbits/s speed=1.57x    
+log: frame=12942 fps= 47 q=13.0 size=   76288kB time=00:07:11.21 bitrate=1449.3kbits/s speed=1.57x    
+log: frame=12965 fps= 47 q=14.0 size=   76544kB time=00:07:11.93 bitrate=1451.7kbits/s speed=1.56x    
+log: frame=12986 fps= 47 q=14.0 size=   76800kB time=00:07:12.63 bitrate=1454.2kbits/s speed=1.56x    
+log: frame=13011 fps= 47 q=13.0 size=   77056kB time=00:07:13.53 bitrate=1456.0kbits/s speed=1.56x    
+log: frame=13033 fps= 47 q=12.0 size=   77056kB time=00:07:14.20 bitrate=1453.8kbits/s speed=1.56x    
+log: frame=13054 fps= 47 q=12.0 size=   77312kB time=00:07:14.93 bitrate=1456.2kbits/s speed=1.56x    
+log: frame=13076 fps= 47 q=12.0 size=   77568kB time=00:07:15.63 bitrate=1458.7kbits/s speed=1.56x    
+log: frame=13096 fps= 47 q=11.0 size=   77824kB time=00:07:16.32 bitrate=1461.1kbits/s speed=1.56x    
+log: frame=13118 fps= 47 q=15.0 size=   78080kB time=00:07:17.03 bitrate=1463.6kbits/s speed=1.56x    
+log: frame=13139 fps= 47 q=14.0 size=   78336kB time=00:07:17.73 bitrate=1466.0kbits/s speed=1.56x    
+log: frame=13158 fps= 47 q=18.0 size=   78336kB time=00:07:18.36 bitrate=1463.9kbits/s speed=1.56x    
+log: frame=13179 fps= 47 q=16.0 size=   78848kB time=00:07:19.11 bitrate=1471.0kbits/s speed=1.56x    
+log: frame=13200 fps= 47 q=17.0 size=   78848kB time=00:07:19.76 bitrate=1468.8kbits/s speed=1.56x    
+log: frame=13219 fps= 47 q=15.0 size=   79104kB time=00:07:20.50 bitrate=1471.1kbits/s speed=1.56x    
+log: frame=13239 fps= 47 q=14.0 size=   79360kB time=00:07:21.06 bitrate=1474.0kbits/s speed=1.56x    
+log: frame=13259 fps= 47 q=14.0 size=   79616kB time=00:07:21.73 bitrate=1476.5kbits/s speed=1.56x    
+log: frame=13280 fps= 47 q=12.0 size=   79872kB time=00:07:22.43 bitrate=1478.9kbits/s speed=1.56x    
+log: frame=13301 fps= 47 q=12.0 size=   79872kB time=00:07:23.13 bitrate=1476.6kbits/s speed=1.56x    
+log: frame=13324 fps= 47 q=12.0 size=   80128kB time=00:07:23.90 bitrate=1478.7kbits/s speed=1.56x    
+log: frame=13343 fps= 47 q=15.0 size=   80384kB time=00:07:24.53 bitrate=1481.3kbits/s speed=1.56x    
+log: frame=13363 fps= 47 q=12.0 size=   80640kB time=00:07:25.20 bitrate=1483.8kbits/s speed=1.56x    
+log: frame=13382 fps= 47 q=14.0 size=   80896kB time=00:07:25.83 bitrate=1486.4kbits/s speed=1.56x    

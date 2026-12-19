@@ -1,0 +1,138 @@
+2026-12-19 13:03:42,782 INFO Already scheduled: ['2026-11-09T12:00:00+05:30', '2026-11-09T15:00:00+05:30', '2026-11-09T18:00:00+05:30', '2026-11-10T12:00:00+05:30', '2026-11-10T15:00:00+05:30', '2026-11-10T18:00:00+05:30', '2026-11-11T12:00:00+05:30', '2026-11-11T18:00:00+05:30', '2026-11-12T12:00:00+05:30', '2026-11-12T18:00:00+05:30', '2026-11-13T12:00:00+05:30', '2026-11-13T18:00:00+05:30', '2026-11-14T12:00:00+05:30', '2026-11-14T18:00:00+05:30', '2026-11-15T12:00:00+05:30', '2026-11-15T18:00:00+05:30', '2026-11-16T12:00:00+05:30']
+2026-12-19 13:03:42,785 INFO Next lesson: Python #14 - Loops: for loops over sequences
+2026-12-19 13:04:29,523 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-19 13:04:56,652 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-19 13:05:14,221 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-19 13:05:14,221 INFO Review fix: Error: The script title and introduction focus on "Big O Notation" and algorithm analysis, but the provided script title in the prompt request was 'Python: Loops: for loops over sequences'. The content does not match the requested topic of for loops over sequences in Python.
+2026-12-19 13:05:14,221 INFO Review fix: Error: The script contains no Python code examples demonstrating for loops over sequences (lists, tuples, strings). It only contains abstract algorithm analysis examples.
+2026-12-19 13:05:14,221 INFO Review fix: Error: The code snippets provided (find_max, print_pairs, print_triangular) are not explicitly labeled as being run in Python, and the syntax `for num in arr:` while valid Python, is presented in the context of algorithm analysis rather than Python loop mechanics.
+2026-12-19 13:05:14,221 INFO Review fix: Error: Misleading simplification: The explanation of Big O notation states it describes growth 'towards infinity'. While technically correct in limit theory, for beginners, it is more accurate to say it describes growth as input size 'increases' or 'scales', avoiding potential confusion about asymptotic limits.
+2026-12-19 13:05:14,221 INFO Review fix: Error: In the 'print_triangular' example, the explanation claims the complexity is O(n²) because the sum is n(n-1)/2. While the result is correct, the reasoning 'we are left with n times n' is slightly imprecise for a teacher. The correct simplification is n(n-1)/2 ~ n²/2, and dropping the constant 1/2 leaves n². The current phrasing might confuse students into thinking 0+1+...+(n-1) is directly n² without the factor of 1/2.
+2026-12-19 13:05:14,221 INFO Review fix: Error: The script mentions 'Amortized Analysis' regarding dynamic arrays but provides no Python code example showing a list append or resize operation, making the explanation abstract.
+2026-12-19 13:05:14,221 INFO Review fix: Error: The closing remarks shift abruptly from loop concepts to a general sign-off without reinforcing the specific Python loop concepts requested in the title.
+2026-12-19 13:05:16,829 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-19 13:05:16,954 INFO People search for: loop inside loop in python; loops and nested loops in python
+2026-12-19 13:05:17,586 INFO Using NVIDIA model: nvidia/nemotron-3.5-lightning-30b-a3b
+2026-12-19 13:05:17,586 INFO Title polished: Big O Notation Explained | Python Course #14 -> Nested Loops in Python: Why Big O Matters
+2026-12-19 13:05:17,586 INFO YouTube title: Nested Loops in Python: Why Big O Matters
+2026-12-19 13:05:18,935 INFO Created notebook 4ff80a5c-2c66-4e11-b33e-8b08426c658c
+2026-12-19 13:05:22,068 INFO Script added as source
+2026-12-19 13:05:24,343 INFO Started cinematic video generation (task 7d0fc366-3b28-4be3-a063-92b4a47c47f5)
+2026-12-19 13:05:24,344 INFO Waiting for cinematic video (can take 30+ minutes)
+2026-12-19 13:34:21,970 INFO Downloaded cinematic video to output/video_raw.mp4
+2026-12-19 13:34:24,832 INFO Started NotebookLM Short (task 685cb33f-191d-4997-8710-50eca75033fc)
+2026-12-19 13:44:05,915 INFO Downloaded NotebookLM Short to output/short_raw.mp4
+2026-12-19 13:44:08,900 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-19 13:44:10,536 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-19 13:44:11,540 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-19 13:44:29,807 INFO Watermark removal: 0%
+2026-12-19 13:44:34,812 INFO Watermark removal: 2%
+2026-12-19 13:44:39,817 INFO Watermark removal: 4%
+2026-12-19 13:44:44,821 INFO Watermark removal: 5%
+2026-12-19 13:44:49,826 INFO Watermark removal: 7%
+2026-12-19 13:44:54,830 INFO Watermark removal: 8%
+2026-12-19 13:44:59,836 INFO Watermark removal: 9%
+2026-12-19 13:45:04,840 INFO Watermark removal: 11%
+2026-12-19 13:45:09,844 INFO Watermark removal: 12%
+2026-12-19 13:45:14,850 INFO Watermark removal: 14%
+2026-12-19 13:45:20,077 INFO Watermark removal: 16%
+2026-12-19 13:45:25,082 INFO Watermark removal: 18%
+2026-12-19 13:45:30,086 INFO Watermark removal: 19%
+2026-12-19 13:45:35,091 INFO Watermark removal: 21%
+2026-12-19 13:45:40,095 INFO Watermark removal: 23%
+2026-12-19 13:45:45,100 INFO Watermark removal: 25%
+2026-12-19 13:45:50,105 INFO Watermark removal: 26%
+2026-12-19 13:45:55,110 INFO Watermark removal: 28%
+2026-12-19 13:46:00,115 INFO Watermark removal: 30%
+2026-12-19 13:46:05,119 INFO Watermark removal: 31%
+2026-12-19 13:46:10,122 INFO Watermark removal: 32%
+2026-12-19 13:46:15,127 INFO Watermark removal: 34%
+2026-12-19 13:46:20,376 INFO Watermark removal: 35%
+2026-12-19 13:46:25,380 INFO Watermark removal: 37%
+2026-12-19 13:46:30,386 INFO Watermark removal: 38%
+2026-12-19 13:46:35,390 INFO Watermark removal: 40%
+2026-12-19 13:46:40,395 INFO Watermark removal: 41%
+2026-12-19 13:46:45,400 INFO Watermark removal: 43%
+2026-12-19 13:46:50,404 INFO Watermark removal: 44%
+2026-12-19 13:46:55,409 INFO Watermark removal: 46%
+2026-12-19 13:47:00,413 INFO Watermark removal: 47%
+2026-12-19 13:47:05,418 INFO Watermark removal: 49%
+2026-12-19 13:47:10,421 INFO Watermark removal: 50%
+2026-12-19 13:47:15,427 INFO Watermark removal: 52%
+2026-12-19 13:47:20,659 INFO Watermark removal: 53%
+2026-12-19 13:47:25,664 INFO Watermark removal: 55%
+2026-12-19 13:47:30,669 INFO Watermark removal: 56%
+2026-12-19 13:47:35,674 INFO Watermark removal: 58%
+2026-12-19 13:47:40,679 INFO Watermark removal: 59%
+2026-12-19 13:47:45,683 INFO Watermark removal: 61%
+2026-12-19 13:47:50,688 INFO Watermark removal: 62%
+2026-12-19 13:47:55,693 INFO Watermark removal: 63%
+2026-12-19 13:48:00,698 INFO Watermark removal: 65%
+2026-12-19 13:48:05,702 INFO Watermark removal: 67%
+2026-12-19 13:48:10,706 INFO Watermark removal: 68%
+2026-12-19 13:48:15,712 INFO Watermark removal: 70%
+2026-12-19 13:48:20,937 INFO Watermark removal: 71%
+2026-12-19 13:48:25,942 INFO Watermark removal: 73%
+2026-12-19 13:48:30,946 INFO Watermark removal: 75%
+2026-12-19 13:48:35,949 INFO Watermark removal: 76%
+2026-12-19 13:48:40,953 INFO Watermark removal: 78%
+2026-12-19 13:48:45,959 INFO Watermark removal: 80%
+2026-12-19 13:48:50,964 INFO Watermark removal: 81%
+2026-12-19 13:48:55,969 INFO Watermark removal: 83%
+2026-12-19 13:49:00,972 INFO Watermark removal: 84%
+2026-12-19 13:49:05,977 INFO Watermark removal: 85%
+2026-12-19 13:49:10,982 INFO Watermark removal: 87%
+2026-12-19 13:49:15,985 INFO Watermark removal: 88%
+2026-12-19 13:49:21,212 INFO Watermark removal: 90%
+2026-12-19 13:49:26,217 INFO Watermark removal: 91%
+2026-12-19 13:49:31,222 INFO Watermark removal: 92%
+2026-12-19 13:49:36,227 INFO Watermark removal: 94%
+2026-12-19 13:49:41,232 INFO Watermark removal: 95%
+2026-12-19 13:49:46,236 INFO Watermark removal: 97%
+2026-12-19 13:49:51,240 INFO Watermark removal: 99%
+2026-12-19 13:49:56,245 INFO Clicking 'Download Clean Video'
+2026-12-19 13:50:04,714 INFO Downloaded clean video after 353s
+2026-12-19 13:50:04,884 INFO Website result: {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 502.712018, 'has_audio': True} (original {'width': 1280, 'height': 720, 'fps': 30.0, 'duration': 505.753832, 'has_audio': True})
+2026-12-19 13:50:04,929 INFO Adding channel name watermark: GetYr_CSE
+2026-12-19 13:52:49,206 INFO Added intro + video_final_main + outro
+2026-12-19 13:52:49,206 INFO Edited video saved to output/video_final.mp4
+2026-12-19 13:52:49,344 INFO Thumbnail candidate at 0.5s: detail 13.7
+2026-12-19 13:52:49,481 INFO Thumbnail candidate at 1.0s: detail 13.7
+2026-12-19 13:52:49,624 INFO Thumbnail candidate at 1.5s: detail 13.7
+2026-12-19 13:52:49,771 INFO Thumbnail candidate at 2.0s: detail 13.8
+2026-12-19 13:52:49,925 INFO Thumbnail candidate at 2.5s: detail 13.7
+2026-12-19 13:52:50,087 INFO Thumbnail candidate at 3.0s: detail 13.7
+2026-12-19 13:52:50,255 INFO Thumbnail candidate at 3.5s: detail 13.8
+2026-12-19 13:52:50,434 INFO Thumbnail candidate at 4.0s: detail 13.8
+2026-12-19 13:52:50,622 INFO Thumbnail candidate at 5.0s: detail 13.7
+2026-12-19 13:52:50,670 INFO Thumbnail taken from the video at 2.0s -> output/thumbnail.jpg
+2026-12-19 13:52:52,691 INFO Upload 20%
+2026-12-19 13:52:52,926 INFO Upload 41%
+2026-12-19 13:52:53,102 INFO Upload 61%
+2026-12-19 13:52:53,362 INFO Upload 82%
+2026-12-19 13:52:53,988 INFO Uploaded: https://youtu.be/D_EqxsQMZqw (public)
+2026-12-19 13:52:56,407 INFO Thumbnail set
+2026-12-19 13:52:57,161 INFO Added to playlist: Python Course - Beginner to Advanced
+2026-12-19 13:53:00,174 INFO Video selected on https://notebooklmremover.com/en, waiting for processing
+2026-12-19 13:53:01,833 INFO Chose site mode 'Quality Priority (Original FPS, Slow)'
+2026-12-19 13:53:02,837 INFO Clicking '🚀 Start Removing Watermark'
+2026-12-19 13:53:11,240 INFO Watermark removal: 9%
+2026-12-19 13:53:16,246 INFO Watermark removal: 18%
+2026-12-19 13:53:21,250 INFO Watermark removal: 27%
+2026-12-19 13:53:26,255 INFO Watermark removal: 36%
+2026-12-19 13:53:31,260 INFO Watermark removal: 44%
+2026-12-19 13:53:36,265 INFO Watermark removal: 54%
+2026-12-19 13:53:41,270 INFO Watermark removal: 63%
+2026-12-19 13:53:46,275 INFO Watermark removal: 71%
+2026-12-19 13:53:51,279 INFO Watermark removal: 80%
+2026-12-19 13:53:56,284 INFO Watermark removal: 89%
+2026-12-19 13:54:01,287 INFO Clicking 'Download Clean Video'
+2026-12-19 13:54:09,665 INFO Downloaded clean video after 66s
+2026-12-19 13:54:09,825 INFO Website result: {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 70.635102, 'has_audio': True} (original {'width': 720, 'height': 1280, 'fps': 30.0, 'duration': 73.700136, 'has_audio': True})
+2026-12-19 13:54:24,070 INFO Using NotebookLM's Short (watermark removed)
+2026-12-19 13:54:25,762 INFO Uploaded: https://youtu.be/GHLFo0QVBqU (public)
+2026-12-19 13:54:25,763 INFO Short uploaded: https://youtu.be/GHLFo0QVBqU
+2026-12-19 13:55:32,388 WARNING Instagram direct upload failed: Instagram upload failed (400): {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}} - trying the public-link method
+2026-12-19 13:56:41,242 INFO Instagram Reel posted via link (id 18211789672373865)
+2026-12-19 13:56:42,577 INFO Done: Nested Loops in Python: Why Big O Matters
+2026-12-19 13:56:44,085 INFO Deleted old NotebookLM notebook 4ff80a5c-2c66-4e11-b33e-8b08426c658c
