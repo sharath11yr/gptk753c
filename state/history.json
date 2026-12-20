@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "topic": "Data Structures & Algorithms: Lesson 8: Linked Lists - Doubly Linked List and Circular LL",
-    "title": "Why We Need Doubly Linked Lists: The Backwards Navigation Problem",
-    "youtube_id": "B8WDpoTbT64"
-  },
-  {
-    "date": "2026-11-19",
-    "topic": "Data Structures & Algorithms: Lesson 9: Stacks - Introduction and Array Implementation",
-    "title": "The Last In First Out Rule: Why Stacks Work",
-    "youtube_id": "rQ4mptMxlGY"
-  },
-  {
-    "date": "2026-11-19",
-    "topic": "Data Structures & Algorithms: Lesson 10: Stacks - Linked List Implementation and Problems",
-    "title": "Why Stacks Need Linked Lists: The Dynamic Size Problem",
-    "youtube_id": "U47IBfsnEoo"
-  },
-  {
-    "date": "2026-11-19",
-    "topic": "Data Structures & Algorithms: Lesson 11: Queues - Introduction and Array Implementation",
-    "title": "The Queue Problem: Why Stacks Fail at Ticket Lines",
-    "youtube_id": "5auG2hFhXK4"
-  },
-  {
     "date": "2026-11-20",
     "topic": "Data Structures & Algorithms: Lesson 12: Queues - Linked List Implementation and Circular Queue",
     "title": "How Linked Lists FIX the Queue Memory Problem (Circular Queue) | Data Structures",
@@ -742,5 +718,11 @@
     "topic": "Python: Loops: while loops and control",
     "title": "Binary Search Algorithm: Why Linear Search Fails + Python Tutorial",
     "youtube_id": "-iaMwzlOWa0"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Python: break, continue and loop patterns: Breaking and skipping",
+    "title": "Break vs Continue: The Loop Control Difference You Didn't Know",
+    "youtube_id": "rliNBJILno4"
   }
 ]
