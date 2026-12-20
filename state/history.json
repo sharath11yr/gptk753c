@@ -736,5 +736,11 @@
     "topic": "Python: Lists in depth: Creating and accessing lists",
     "title": "Python Lists: How Data is Actually Stored in Memory",
     "youtube_id": "2D5JaPw9tjs"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Python: Lists in depth: Modifying lists",
+    "title": "Big O Notation: Why Linear Search Fails at 10 Million Items",
+    "youtube_id": "-5wVsJz1TMQ"
   }
 ]
