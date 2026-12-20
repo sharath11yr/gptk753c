@@ -730,5 +730,11 @@
     "topic": "Python: break, continue and loop patterns: Infinite loops and flags",
     "title": "How break, continue and Flags Actually Work in Python",
     "youtube_id": "WJlB8KohQu0"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Python: Lists in depth: Creating and accessing lists",
+    "title": "Python Lists: How Data is Actually Stored in Memory",
+    "youtube_id": "2D5JaPw9tjs"
   }
 ]
