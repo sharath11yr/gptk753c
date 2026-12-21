@@ -730,5 +730,11 @@
     "topic": "Python: Tuples and when to use them: Introduction and unpacking",
     "title": "Why Tuples? The 'ID Card' Data Structure You're Missing",
     "youtube_id": "EoRSnsyy8IA"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Python: Sets and set operations: Creating and basic operations",
+    "title": "Python Sets Explained: Why Order Doesn't Matter",
+    "youtube_id": "sBe71Geqnlk"
   }
 ]
