@@ -736,5 +736,11 @@
     "topic": "Python: Sets and set operations: Creating and basic operations",
     "title": "Python Sets Explained: Why Order Doesn't Matter",
     "youtube_id": "sBe71Geqnlk"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Python: Dictionaries in depth: Creating and accessing",
+    "title": "Python Dictionaries vs Lists: Why ID Numbers Change Everything",
+    "youtube_id": "5ip0YYGW5fA"
   }
 ]
