@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "topic": "Data Structures & Algorithms: Lesson 12: Queues - Linked List Implementation and Circular Queue",
-    "title": "How Linked Lists FIX the Queue Memory Problem (Circular Queue) | Data Structures",
-    "youtube_id": "6qCbAJ5AhI0"
-  },
-  {
-    "date": "2026-11-20",
-    "topic": "Data Structures & Algorithms: Lesson 13: Hashing - Fundamentals and Collision Handling",
-    "title": "How Hashing Actually Works: The Magic Behind Instant Search",
-    "youtube_id": "oBEs3JiMzio"
-  },
-  {
-    "date": "2026-11-20",
-    "topic": "Data Structures & Algorithms: Lesson 14: Hashing - Open Addressing and Rehashing",
-    "title": "Open Addressing vs Chaining: The Parking Lot Problem",
-    "youtube_id": "FgHjF3BBkr4"
-  },
-  {
-    "date": "2026-11-20",
-    "topic": "Data Structures & Algorithms: Lesson 15: Recursion - Basics and Direct Recursion",
-    "title": "How Recursion Actually Works: The Domino Effect Behind the Code",
-    "youtube_id": "Qk8khFgEXIw"
-  },
-  {
     "date": "2026-11-21",
     "topic": "Data Structures & Algorithms: Lesson 16: Recursion - Backtracking and N-Queens",
     "title": "How Computers Solve the N-Queens Puzzle: Backtracking Algorithm",
@@ -742,5 +718,11 @@
     "topic": "Python: Lists in depth: Modifying lists",
     "title": "Big O Notation: Why Linear Search Fails at 10 Million Items",
     "youtube_id": "-5wVsJz1TMQ"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "Python: Lists in depth: List methods",
+    "title": "Python Lists: The 1,000 Order Shortcut",
+    "youtube_id": "2JnI3DeYFuY"
   }
 ]
