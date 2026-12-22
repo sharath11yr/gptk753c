@@ -736,5 +736,11 @@
     "topic": "Python: Function arguments: Default and keyword arguments",
     "title": "Default Arguments in Python: What Really Happens if You Forget?",
     "youtube_id": "fVs4T6A8MG4"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Python: Functions: Positional and variable-length arguments",
+    "title": "Python Function Args and Kwargs: The Variable Length Secret",
+    "youtube_id": "oNe27X6BC68"
   }
 ]
