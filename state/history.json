@@ -730,5 +730,11 @@
     "topic": "Python: Functions: defining and calling basics",
     "title": "Defining and Calling Functions in Python",
     "youtube_id": "WOo-jClKDXE"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Python: Function arguments: Default and keyword arguments",
+    "title": "Default Arguments in Python: What Really Happens if You Forget?",
+    "youtube_id": "fVs4T6A8MG4"
   }
 ]
