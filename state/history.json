@@ -730,5 +730,11 @@
     "topic": "Python: Functions: Recursion basics and call stack",
     "title": "The Call Stack: How Python Actually Handles Recursion",
     "youtube_id": "_V9NNebdY8w"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Python: Advanced Functions: Higher-order functions and map/filter",
+    "title": "Higher-Order Functions: Why map() and filter() Change How You Code",
+    "youtube_id": "DImvKQDiKe4"
   }
 ]
