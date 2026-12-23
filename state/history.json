@@ -736,5 +736,11 @@
     "topic": "Python: Advanced Functions: Higher-order functions and map/filter",
     "title": "Higher-Order Functions: Why map() and filter() Change How You Code",
     "youtube_id": "DImvKQDiKe4"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Python: Advanced Functions: Lambda expressions and closures",
+    "title": "How Python Lambda Functions Actually Work (And Why You Need Them)",
+    "youtube_id": "tDkXzApNlWg"
   }
 ]
