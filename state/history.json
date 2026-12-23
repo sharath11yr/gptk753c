@@ -724,5 +724,11 @@
     "topic": "Python: Functions: Docstrings and function annotations",
     "title": "Master Theorem: The Intuition Behind Recursion Trees",
     "youtube_id": "AdL_Xo8vh8w"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Python: Functions: Recursion basics and call stack",
+    "title": "The Call Stack: How Python Actually Handles Recursion",
+    "youtube_id": "_V9NNebdY8w"
   }
 ]
