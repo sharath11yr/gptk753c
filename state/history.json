@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "topic": "Data Structures & Algorithms: Lesson 20: Merge Sort - Divide and Conquer",
-    "title": "Merge Sort: Why It's The Fastest Sorting Algorithm",
-    "youtube_id": "uR4mAHbE_4U"
-  },
-  {
-    "date": "2026-11-22",
-    "topic": "Data Structures & Algorithms: Lesson 21: Quick Sort - Pivot and Partitioning",
-    "title": "How Quick Sort Picks a Pivot: The Hidden Logic Behind Fast Sorting",
-    "youtube_id": "y0GEv5hlD14"
-  },
-  {
-    "date": "2026-11-22",
-    "topic": "Data Structures & Algorithms: Lesson 22: Trees - Binary Tree Structure and Properties",
-    "title": "Why Binary Search Trees Are Faster Than Lists (And How They Work)",
-    "youtube_id": "ljS5J41hjxY"
-  },
-  {
-    "date": "2026-11-22",
-    "topic": "Data Structures & Algorithms: Lesson 23: Binary Search Tree - Insertion and Search",
-    "title": "How Binary Search Trees Actually Work: Insertion and Search Step-by-Step",
-    "youtube_id": "Ngee5iWiKd0"
-  },
-  {
     "date": "2026-11-23",
     "topic": "Data Structures & Algorithms: Lesson 24: Heaps - Min Heap and Max Heap Operations",
     "title": "Min Heap vs Max Heap: The Hidden Data Structure Powering Your OS",
@@ -742,5 +718,11 @@
     "topic": "Python: Functions: Positional and variable-length arguments",
     "title": "Python Function Args and Kwargs: The Variable Length Secret",
     "youtube_id": "oNe27X6BC68"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "Python: Functions: Docstrings and function annotations",
+    "title": "Master Theorem: The Intuition Behind Recursion Trees",
+    "youtube_id": "AdL_Xo8vh8w"
   }
 ]
