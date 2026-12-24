@@ -1,0 +1,30 @@
+{
+  "title": "python modules and pip: What Really Happens When You Install a Package?",
+  "cover_text": "PYTHON PIP",
+  "short_hook": "Master pip to install any Python package instantly.",
+  "description": "Learn how to install and use third-party packages with pip. Discover the Python Package Index and virtual environments. In this lesson: Install packages via pip, import modules into your scripts, understand wheel files and dependencies, use virtual environments to isolate projects, and avoid common import errors.\n\nAbout GetYr_CSE: complete computer science courses from beginner to advanced - Python, Java, Git, DBMS, OS, networks, ML and Gen AI - explained in depth with real examples. New lessons every day.\nSubscribe and turn on notifications so you never miss a video.\n\n#Python #programming #computerscience #PythonModulesAndPip #PythonModulesAndPackagesTutorial #PythonCourse #PythonPip #PythonPackages #PythonThirdParty #PythonImport #PythonRequests #PythonPandas #PythonVirtualEnvironment #PythonPypi #LearnPython",
+  "hashtags": [
+    "#Python",
+    "#programming",
+    "#computerscience"
+  ],
+  "tags": [
+    "python modules and pip",
+    "python modules and packages tutorial",
+    "python course",
+    "python pip",
+    "python packages",
+    "python third party",
+    "python import",
+    "python requests",
+    "python pandas",
+    "python virtual environment",
+    "python pypi",
+    "learn python",
+    "python programming",
+    "python tutorial",
+    "python modules",
+    "python beginners"
+  ],
+  "playlist": "Python Course - Beginner to Advanced"
+}
