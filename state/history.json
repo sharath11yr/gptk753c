@@ -724,5 +724,11 @@
     "topic": "Python: Modules and Importing: Standard library basics",
     "title": "Python Modules vs Packages: What Really Happens",
     "youtube_id": "_Oa0Y5uKW0o"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Python: Modules and Importing: Third-party packages and pip",
+    "title": "python modules and pip: What Really Happens When You Install a Package?",
+    "youtube_id": "Bss-S5fdQqw"
   }
 ]
