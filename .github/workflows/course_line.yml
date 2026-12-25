@@ -1,0 +1,32 @@
+name: Course line - draw parts one after another
+run-name: "line ${{ inputs.parts }}"
+# parts = "rpi:r7_together esp32:e0_from_zero kicad:k1_start ...": draws the first part with its course workflow, waits for it (one repeat if it fails),
+# then starts itself again with the rest. Only one part is drawn at a time. Stops when a part fails twice. Voices must be ready.
+on:
+  workflow_dispatch:
+    inputs:
+      parts: {description: "course:part names in order, separated by spaces", required: true}
+permissions: {contents: read, actions: write}
+concurrency: {group: course-line, cancel-in-progress: false}
+env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", ALL: "${{ inputs.parts }}"}
+jobs:
+  next:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - run: |
+          set -- $ALL; first=$1; shift; rest="$*"; c=${first%%:*}; e=${first#*:}
+          case "$c" in rpi|esp32|kicad) ;; *) echo "unknown course $c"; exit 1;; esac
+          last() { gh run list --workflow "$c.yml" --limit 40 --json databaseId,displayTitle,status,conclusion --jq "[.[]|select(.displayTitle==\"$c render $e\")][0]|\"\(.databaseId) \(.status) \(.conclusion)\"" || echo "? ? ?"; }
+          # a drawing of another part may still be running: wait for it
+          for i in $(seq 200); do n=$(for w in rpi esp32 kicad; do gh run list --workflow $w.yml --limit 20 --json displayTitle,status --jq '.[]|select(.status!="completed" and (.displayTitle|contains(" render ")))|.displayTitle'; done) && [ -z "$n" ] && break; sleep 45; done
+          old=$(last | cut -d' ' -f1)
+          gh workflow run "$c.yml" --ref main -f stage=render -f ep="$e"
+          for i in $(seq 20); do sleep 10; r=$(last); id=${r%% *}; [ "$id" != "$old" ] && [ "$id" != "?" ] && [ "$id" != null ] && break; id=; done
+          [ -n "$id" ] || { echo "did not start"; exit 1; }
+          echo "drawing $c $e: run $id"; again=0
+          while :; do sleep 45; s=$(gh run view "$id" --json status,conclusion --jq '"\(.status) \(.conclusion)"' || echo "?"); case "$s" in
+            "completed success") break;;
+            completed*) [ $again = 1 ] && { echo "$c $e failed twice"; exit 1; }; again=1; gh run rerun "$id" --failed; sleep 30;;
+          esac; done
+          [ -z "$rest" ] || gh workflow run course_line.yml --ref main -f parts="$rest"
