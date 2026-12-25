@@ -1,0 +1,105 @@
+name: KiCad course - voice, render, join
+run-name: "kicad ${{ inputs.stage }} ${{ inputs.ep }}"
+# The complete KiCad course. Lesson files, pictures and tools live in sharath11yr/gptk755blend, branch stm32-course, studio/explainer/episodes/kicad.
+# stage=voice : narrate one part (ep), save it to the release "kicad-course" of this repository.
+# stage=render: draw one part in parallel pieces, join and check it -> <ep>.mp4 in the release.
+# stage=final : put all parts (ep = names in order, separated by spaces) together -> kicad_full.mp4 and chapters.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      stage: {description: "voice, render or final", default: "voice"}
+      ep: {description: "part name(s) without extension", default: "e1_what_is_kicad"}
+permissions: {contents: write}
+concurrency: {group: "kicad-${{ inputs.stage }}-${{ inputs.ep }}", cancel-in-progress: true}
+env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", EP: "${{ inputs.ep }}", TAG: kicad-course, PARTS: "18"}
+jobs:
+  voice:
+    if: inputs.stage == 'voice'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults: {run: {working-directory: studio/explainer}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, ref: stm32-course}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          bash ../../.github/apt.sh espeak-ng ffmpeg
+          pip install -q "torch<2.9" --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" soundfile "torch<2.9"
+          python3 -u voice_course.py "episodes/kicad/$EP.json" public props.json
+          python3 course_queue.py cues "episodes/kicad/$EP.json" props.json
+          tar czf "$EP.voice.tgz" props.json public/audio
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "KiCad complete course" --notes "Parts and the finished video" || true
+          gh release upload "$TAG" "$EP.voice.tgz" --clobber
+  render:
+    if: inputs.stage == 'render'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]}
+    defaults: {run: {working-directory: studio/explainer}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, ref: stm32-course}
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: |
+          npm ci || npm install
+          gh release download "$TAG" -p "$EP.voice.tgz" && tar xzf "$EP.voice.tgz"
+          python3 course_sync.py "episodes/kicad/$EP.json" props.json
+          R=$(python3 -c "import json;n=sum(b['frames'] for b in json.load(open('props.json'))['ep']['beats']);k=${{ matrix.part }};P=$PARTS;print(f'{n*k//P}-{n*(k+1)//P-1}')")
+          bash ../../.github/draw.sh Course3D $R part.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "part-${{ matrix.part }}", path: studio/explainer/part.mp4, retention-days: 3, overwrite: true}
+  join:
+    needs: render
+    if: inputs.stage == 'render'
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: studio/explainer}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, ref: stm32-course}
+      - uses: actions/download-artifact@v4
+        with: {path: studio/explainer/parts}
+      - run: |
+          bash ../../.github/apt.sh ffmpeg
+          gh release download "$TAG" -p "$EP.voice.tgz" && tar xzf "$EP.voice.tgz"
+          python3 course_sync.py "episodes/kicad/$EP.json" props.json
+          for i in $(seq 0 $((PARTS-1))); do echo "file 'parts/part-$i/part.mp4'"; done > list.txt
+          python3 - <<'P'
+          import json, subprocess
+          bs = json.load(open("props.json"))["ep"]["beats"]; ins = []; fl = []
+          for b in bs:
+              n = len(fl); ins += ["-i", "public/audio/" + b["audio"]]
+              fl.append(f"[{n}:a]aresample=48000,apad,atrim=0:{b['frames']/30}[a{n}]")
+          g = ";".join(fl) + ";" + "".join(f"[a{i}]" for i in range(len(bs))) + f"concat=n={len(bs)}:v=0:a=1,loudnorm=I=-14:TP=-1.5:LRA=11[o]"
+          subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", g, "-map", "[o]", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "voice.m4a"], check=True)
+          P
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i voice.m4a -map 0:v -map 1:a -c copy -movflags +faststart "$EP.mp4"
+          python3 course_queue.py check "$EP.mp4" props.json
+          pip install -q numpy && python3 course_empty.py "$EP.mp4" | tee -a $GITHUB_STEP_SUMMARY || true
+          cp props.json "$EP.props.json"; gh release upload "$TAG" "$EP.mp4" "$EP.props.json" --clobber
+  final:
+    if: inputs.stage == 'final'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: sharath11yr/gptk755blend, ref: stm32-course}
+      - run: |
+          bash .github/apt.sh ffmpeg
+          for p in $EP; do gh release download "$TAG" -p "$p.mp4" -p "$p.props.json"; echo "file '$p.mp4'" >> list.txt; done
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -c copy -movflags +faststart kicad_full.mp4
+          python3 - <<'P'
+          import json, os
+          t = 0; out = []
+          for p in os.environ["EP"].split():
+              e = json.load(open(p + ".props.json"))["ep"]; out.append((t, e["title"])); t += sum(b["frames"] for b in e["beats"]) / 30
+          s = lambda x: (f"{int(x)//3600}:{int(x)%3600//60:02d}:{int(x)%60:02d}" if t >= 3600 else f"{int(x)//60}:{int(x)%60:02d}")
+          open("chapters.txt", "w").write("\n".join(f"{s(a)} {b}" for a, b in out) + f"\n\nlength {s(t)}\n"); print(open("chapters.txt").read())
+          P
+          ffprobe -v error -show_entries format=duration,size -of csv=p=0 kicad_full.mp4 | tee -a $GITHUB_STEP_SUMMARY
+          gh release upload "$TAG" kicad_full.mp4 chapters.txt --clobber
