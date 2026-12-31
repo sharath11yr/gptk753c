@@ -102,4 +102,6 @@ jobs:
           open("chapters.txt", "w").write("\n".join(f"{s(a)} {b}" for a, b in out) + f"\n\nlength {s(t)}\n"); print(open("chapters.txt").read())
           P
           ffprobe -v error -show_entries format=duration,size -of csv=p=0 pi5_full.mp4 | tee -a $GITHUB_STEP_SUMMARY
-          gh release upload "$TAG" pi5_full.mp4 chapters.txt --clobber
+          # a release file must be smaller than 2 GB: save the film in pieces, the upload workflow joins them again
+          sha256sum pi5_full.mp4 > pi5_full.sha256; split -b 1900M -d pi5_full.mp4 pi5_full.mp4.part
+          gh release upload "$TAG" pi5_full.mp4.part* pi5_full.sha256 chapters.txt --clobber
