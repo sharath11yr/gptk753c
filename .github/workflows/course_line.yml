@@ -16,10 +16,10 @@ jobs:
     steps:
       - run: |
           set -- $ALL; first=$1; shift; rest="$*"; c=${first%%:*}; e=${first#*:}
-          case "$c" in stm32|rpi|esp32|kicad|fpga|vivado|pi5|proto|rtos) ;; *) echo "unknown course $c"; exit 1;; esac
+          case "$c" in stm32|rpi|esp32|kicad|fpga|vivado|pi5|proto|rtos|vlsi) ;; *) echo "unknown course $c"; exit 1;; esac
           last() { gh run list --workflow "$c.yml" --limit 40 --json databaseId,displayTitle,status,conclusion --jq "[.[]|select(.displayTitle==\"$c render $e\")][0]|\"\(.databaseId) \(.status) \(.conclusion)\"" || echo "? ? ?"; }
           # a drawing of another part may still be running: wait for it
-          for i in $(seq 200); do n=$(for w in stm32 rpi esp32 kicad fpga vivado pi5 proto rtos; do gh run list --workflow $w.yml --limit 20 --json displayTitle,status --jq '.[]|select(.status!="completed" and (.displayTitle|contains(" render ")))|.displayTitle'; done) && [ -z "$n" ] && break; sleep 45; done
+          for i in $(seq 200); do n=$(for w in stm32 rpi esp32 kicad fpga vivado pi5 proto rtos vlsi; do gh run list --workflow $w.yml --limit 20 --json displayTitle,status --jq '.[]|select(.status!="completed" and (.displayTitle|contains(" render ")))|.displayTitle'; done) && [ -z "$n" ] && break; sleep 45; done
           old=$(last | cut -d' ' -f1)
           gh workflow run "$c.yml" --ref main -f stage=render -f ep="$e"
           for i in $(seq 20); do sleep 10; r=$(last); id=${r%% *}; [ "$id" != "$old" ] && [ "$id" != "?" ] && [ "$id" != null ] && break; id=; done
