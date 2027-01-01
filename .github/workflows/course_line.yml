@@ -29,4 +29,6 @@ jobs:
             "completed success") break;;
             completed*) [ $again = 1 ] && { echo "$c $e failed twice"; exit 1; }; again=1; gh run rerun "$id" --failed; sleep 30;;
           esac; done
+          # at the end of the list: go on with line_next.txt (only once: not if this part is in it)
+          [ -n "$rest" ] || { nx=$(gh api "repos/$GH_REPO/contents/line_next.txt" -H "Accept: application/vnd.github.raw" 2>/dev/null) || nx=; case " $nx " in *" $first "*) ;; *) rest=$nx;; esac; }
           [ -z "$rest" ] || gh workflow run course_line.yml --ref main -f parts="$rest"
